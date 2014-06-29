@@ -1,1 +1,39 @@
-## A simple inverse computation
+I've included some sample data from the Mw9 Tohoku-oki earthquake, we'll go here through how to invert it. This symbol `$` indicates things to type at the terminal. This `>>>` indicates things to type in python
+
+1) Create a directory where you will save all your slip inversion projects, for this example we will use `/home/research/slip_inversion`. Create it by typing at the terminal `$ mkdir /home/research/slip_inversion`
+
+2) Navigate to the `${MUD}/run` directory where you will find the template files. Open the inversion parameter file `template.inv.py` in Canopy or in a text editor.
+
+3) Save it to `/home/research/slip_inversion` with a different file name, for example `test01.inv.py`
+
+4) Now we will setup a simple run by modifying the parameters in `test01.inv.py` first you need to define where you will be saving things:
+
+```
+home='/home/research/slip_inversion/'
+project_name='example1'
+run_name='test'
+```
+
+5) Now initalize the project file structure. Set the work flags as follows
+
+```
+init=1 #Initalize project
+make_green=0 #Compute GFs
+make_synthetics=0 #Compute synthetics for a given model at given stations
+G_from_file=0 # =0 read GFs and create a new G, =1 load G from file
+invert=0  # =1 runs inversion, =0 does nothing
+```
+
+6) You can now run the program from python or from the terminal, to run from the terminal type:
+
+`python /home/research/slip_inversion/example1.inv.py`
+
+or from ipython or Canopy you can run by typing
+
+`%run /home/research/slip_inversion/example1.inv.py`
+
+You can check that the file tree has been created and that template files can be found in many of the directories. Please note that **re-running the parameter file with `init=1` will clobber everything**. 
+
+7) Unzip and copy the data found in `$MUD/run/example01.zip` into `>>>/home/research/slip_inversion/example1.inv.py`
+
+8) Setup the inversion parameters
