@@ -30,10 +30,10 @@ invert=0  # =1 runs inversion, =0 does nothing
 
 or from ipython or Canopy you can run by typing
 
-`%run /home/research/slip_inversion/example1.inv.py`
+`>>> %run /home/research/slip_inversion/example1.inv.py`
 
 You can check that the file tree has been created and that template files can be found in many of the directories. Please note that **re-running the parameter file with `init=1` will clobber everything**. 
 
-7) Unzip and copy the data found in `$MUD/run/example01.zip` into `>>>/home/research/slip_inversion/example1.inv.py`
+7) Unzip and copy the data found in `$MUD/run/example01.zip` into `/home/research/slip_inversion/example1.inv.py`
 
 8) Setup the inversion parameters
