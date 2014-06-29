@@ -31,3 +31,5 @@ This symbol `$` indicates things to type in your terminal, this `>>>` indicates 
 8) If the fk directory was properly added type `$ fk.pl` at the terminal, this should produce a help screen. Also type `$ syn`, this should produce another help screen.
 
 9) Add the Mudpy `src/python` folder to your `PYTHONPATH` variable.
+
+10) Define the `MUD` environment variable by typing `$ export MUD = /path/to/mudpy/MudPy`
