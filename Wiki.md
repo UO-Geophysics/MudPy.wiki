@@ -2,7 +2,7 @@ Welcome to the MudPy wiki!
 
 Here you will find some brief instructions on how to get the necessary codes to run MudPy and some brief tutorials to get you started.
 
-### Installing MudPy
+## Installing MudPy
 
 This symbol '$' indicates things to type in your terminal, this '>>>' are things to type in Python.
 
@@ -17,5 +17,7 @@ This symbol '$' indicates things to type in your terminal, this '>>>' are things
 # Setup Mudpy
 
 1. Fire up a terminal window and navigate to the directory were you want to install the code.
+
 2. Clone the repository from github by typing:
-`git clone git@github.com:dmelgarm/MudPy.git`
+
+`$ git clone git@github.com:dmelgarm/MudPy.git`
