@@ -8,26 +8,26 @@ This symbol '$' indicates things to type in your terminal, this '>>>' are things
 
 ### Setup your Python environment
 
-1. [Install NumPy and SciPy](http://www.scipy.org/scipylib/download.html), you can do this manually as in the previous link. Alternatively (I would recommend this) get the [Enthought Python Distribution](https://www.enthought.com/products/epd/) or download [Canopy](https://www.enthought.com/store/)which is a Matlab-like developing environment for Python. Both of those already include NumPy and SciPy and a bunch of other useful stuff and **both are free if you have a .edu email address**.
-1. Get ObsPy which is a set of Python libraries for seismology. Follow the [installation instructions](https://github.com/obspy/obspy/wiki) or just type at your terminal:
+1 [Install NumPy and SciPy](http://www.scipy.org/scipylib/download.html), you can do this manually as in the previous link. Alternatively (I would recommend this) get the [Enthought Python Distribution](https://www.enthought.com/products/epd/) or download [Canopy](https://www.enthought.com/store/)which is a Matlab-like developing environment for Python. Both of those already include NumPy and SciPy and a bunch of other useful stuff and **both are free if you have a .edu email address**.
+2 Get ObsPy which is a set of Python libraries for seismology. Follow the [installation instructions](https://github.com/obspy/obspy/wiki) or just type at your terminal:
 
 `$ pip install obspy`
 
-1. Verify the Obspy installation by typing `>>> import obspy` in python
+3 Verify the Obspy installation by typing `>>> import obspy` in python
 
 ### Setup Mudpy
 
-1. Fire up a terminal window and navigate to the directory were you want to install the code.
-1. Clone the repository from github by typing:
+1 Fire up a terminal window and navigate to the directory were you want to install the code.
+2 Clone the repository from github by typing:
 
 `$ git clone git@github.com:dmelgarm/MudPy.git`
 
-1. Build the fk Green's function code. **Inside the Mudpy directory** navigate to `src/fk` then do 
+3 Build the fk Green's function code. **Inside the Mudpy directory** navigate to `src/fk` then do 
 
 `$ make all`
 
-1. Add the Mudpy `src/fk` folder to your `PATH` variable by modifying your .bashrc or .profile file
+4 Add the Mudpy `src/fk` folder to your `PATH` variable by modifying your .bashrc or .profile file
 
-1. If the fk directory was properly added type `$ fk.pl` at the terminal, this should produce a help screen. Also type `$ syn`, this should produce another help screen.
+5 If the fk directory was properly added type `$ fk.pl` at the terminal, this should produce a help screen. Also type `$ syn`, this should produce another help screen.
 
-1. Add the Mudpy `src/python` folder to your `PYTHONPATH` variable.
+6 Add the Mudpy `src/python` folder to your `PYTHONPATH` variable.
