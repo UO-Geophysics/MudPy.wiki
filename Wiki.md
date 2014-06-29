@@ -4,7 +4,7 @@ Here you will find some brief instructions on how to get the necessary codes to 
 
 ## Installing MudPy
 
-This symbol '$' indicates things to type in your terminal, this '>>>' are things to type in Python.
+This symbol `$` indicates things to type in your terminal, this `>>>` indicates things to type in Python.
 
 ### Setup your Python environment
 
