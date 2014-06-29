@@ -1,6 +1,6 @@
 Welcome to the Mudpy wiki. Here you will find some brief instructions on how to get the necessary codes to run MudPy and some brief tutorials to get you started.
 
-Mudpy does both forward calculations and inverse modeling of finite fault slip models. MudPy can currently handle displacement time series, velocity time series, static field vectors and tsunami time series. In the near future it will also be able to handle strain data.
+Mudpy does both forward calculations and inverse modeling of finite fault slip models with regional data. MudPy can currently handle displacement time series, velocity time series, static field vectors and tsunami time series. In the near future it will also be able to handle strain data.
 
 ## Installing MudPy
 
