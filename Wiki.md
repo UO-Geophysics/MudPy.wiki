@@ -1,3 +1,21 @@
 Welcome to the MudPy wiki!
 
-Here you will find some brief instructions on how to get the necessary codes to run MudPy and some brief tutorials tog et you started
+Here you will find some brief instructions on how to get the necessary codes to run MudPy and some brief tutorials to get you started.
+
+### Installing MudPy
+
+This symbol '$' indicates things to type in your terminal, this '>>>' are things to type in Python.
+
+# Setup your Python environment
+
+1.[Install NumPy and SciPy](http://www.scipy.org/scipylib/download.html), you can do this manually as in the previous link or get the [https://www.enthought.com/products/epd/](Enthought Python Distribution) or download [Canopy](https://www.enthought.com/store/)which is a Matlab-like developing environment for Python. Both of those already include NumPy and SciPy and a bunch of other useful stuff and **both are free if you have a .edu email address**.
+
+2. Get ObsPy which is a set of Python libraries for seismology. Follow the [installation instructions](https://github.com/obspy/obspy/wiki) or just type at your terminal:
+
+`$ pip install obspy`
+
+# Setup Mudpy
+
+1. Fire up a terminal window and navigate to the directory were you want to install the code.
+2. Clone the repository from github by typing:
+`git clone git@github.com:dmelgarm/MudPy.git`
