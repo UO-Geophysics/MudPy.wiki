@@ -1,4 +1,4 @@
-I've included some sample data from the Mw9 Tohoku-oki earthquake, we'll go here through how to invert it. This symbol `$` indicates things to type at the terminal. This `>>>` indicates things to type in python
+I've included some sample data from the Mw9 Tohoku-oki earthquake, we'll go here through how to invert it.
 
 1) Create a directory where you will save all your slip inversion projects, for this example we will use `/home/research/slip_inversion`. Create it by typing at the terminal `$ mkdir /home/research/slip_inversion`
 
