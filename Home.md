@@ -34,4 +34,4 @@ This symbol `$` indicates things to type in your terminal, this `>>>` indicates 
 
 9) Add the Mudpy `src/python` folder to your `PYTHONPATH` variable.
 
-10) Define the `MUD` environment variable by typing `$ export MUD = /path/to/mudpy/MudPy`. You might want this change permanent by adding that line to your `.bashrc` file.
+10) Define the `MUD` environment variable by typing `$ export MUD = /path/to/mudpy/MudPy`. You might want to make this change permanent by adding that line to your `.bashrc` file.
