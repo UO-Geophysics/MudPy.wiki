@@ -26,7 +26,10 @@ This symbol `$` indicates things to type in your terminal, this `>>>` indicates 
 
 6) Build the fk Green's function code. **Inside the Mudpy directory** navigate to `src/fk` then do 
 
-`$ make all`
+```
+$ make clean
+$ make all
+```
 
 7) Add the Mudpy `src/fk` folder to your `PATH` variable by modifying your .bashrc or .profile file
 
