@@ -22,7 +22,7 @@ This symbol `$` indicates things to type in your terminal, this `>>>` indicates 
 
 5) Clone the repository from github by typing:
 
-`$ git clone git@github.com:dmelgarm/MudPy.git`
+`$ git clone https://github.com/dmelgarm/MudPy.git`
 
 6) Build the fk Green's function code. **Inside the Mudpy directory** navigate to `src/fk` then do 
 
