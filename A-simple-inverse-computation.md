@@ -44,7 +44,7 @@ You can check that the file tree has been created and that template files can be
 
 And read in a data file, for example:
 
-`>>>st=read('/home/research/slip_inversion/example1/data/waveforms/FKS011.kdisp.e')
+`>>>st=read('/home/research/slip_inversion/example1/data/waveforms/FKS011.kdisp.e')`
 
 Plot the waveform by typing:
 
@@ -56,6 +56,10 @@ If the plot does not show you can also type:
 >>>plt.plot(st[0].times(),st[0].data)
 >>>plt.xlabel('Seconds')
 >>>plt.ylabel('Displacement (m)')
+>>>plt.title('Station FKS011, East Component')
 ```
+
+You should see something like this:
+![](https://raw.githubusercontent.com/dmelgarm/MudPy/master/wiki/fks011.e.png)
 
 8) Setup the inversion parameters
