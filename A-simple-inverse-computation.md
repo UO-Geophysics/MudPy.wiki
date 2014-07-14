@@ -46,7 +46,7 @@ And read in a data file, for example:
 
 `>>>st=read('/home/research/slip_inversion/example1/data/waveforms/FKS011.kdisp.e')`
 
-Plot the waveform by typing:
+This sample data is in SAC format, obspy is smart enough to figure that out and decode the file correctly. Plot the waveform by typing:
 
 `>>>st.plot()`
 
@@ -61,5 +61,22 @@ If the plot does not show you can also type:
 
 You should see something like this:
 ![](https://raw.githubusercontent.com/dmelgarm/MudPy/master/wiki/fks011.e.png)
+Notice the waveform is 300s long. If you look at the other waveforms you'll see they have similar lengths. So we need to setup the inversion parameters to at least this length.
 
-8) Setup the inversion parameters
+8) Setup the inversion parameters in the parameter file `example1.inv.py`, remember to set `init=0` since we no longer need to initialize. The global variables and action flags should be set as:
+
+```
+########                            GLOBALS                             ########
+home='/home/research/slip_inversion/'
+project_name='example1'
+run_name='test'
+################################################################################
+
+#####              What-do-you-want-to-do flags, 1=do, 0=leave be          #####
+init=0 #Initalize project
+make_green=1 #Compute GFs
+make_synthetics=1 #Compute synthetics for a given model at given stations
+G_from_file=0 # =0 read GFs and create a new G, =1 load G from file
+invert=0  # =1 runs inversion, =0 does nothing
+###############################################################################
+```
