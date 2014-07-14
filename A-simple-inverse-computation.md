@@ -80,3 +80,24 @@ G_from_file=0 # =0 read GFs and create a new G, =1 load G from file
 invert=0  # =1 runs inversion, =0 does nothing
 ###############################################################################
 ```
+
+Now setup the Green's function computation parameters as 
+
+```
+###############            Green function parameters               #############
+coord_type=1 # =0 for cartesian, =1 for lat/lon (will use Earth flattening transform)
+hot_start=0  #Start at a certain subfault number
+model_name='template.mod'   #Velocity model
+fault_name='template.fault'    #Fault geometry
+station_file='template.sta'    #Station distribution
+GF_list='template.gflist'#What GFs are to be computed for each station
+tgf_file='tohoku.tgf'
+G_name='test1' #Either name of GF matrix to load or name to save GF matrix with
+# Displacement and velocity waveform parameters
+NFFT=512 ; dt=1.
+#Tsunami deformation parameters
+tsunNFFT=128 ; tsun_dt=4.0
+#fk-parameters
+dk=0.1 ; pmin=0 ; pmax=1 ; kmax=20
+################################################################################
+```
