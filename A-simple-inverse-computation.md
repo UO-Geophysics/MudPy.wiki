@@ -104,9 +104,14 @@ dk=0.1 ; pmin=0 ; pmax=1 ; kmax=20
 
 This will produce synthetics that are `NFFT*dt` seconds long. In this case this is 512 seconds, which given the length of our data should be long enough.
 
-9) Run the parameter file once again (refer to step 6) and sit back and relax. The program will first compute Green's functions for 189 subfaults contained in the file 
+9) Run the parameter file once again (refer to step 6) and sit back and relax. The program will first compute Green's functions for 189 subfaults contained in the file
+
 `/home/research/slip_inversion/example1/data/station_info/template.fault`
+
 and 5 stations in the file
+
 `/home/research/slip_inversion/example1/data/model_info/template.sta`
-A computation needs to be made for every station/subfault pair. Afterwards the code wil compute the synthetic resulting from applying a triangle source time function with rise time defined in
-`blah`
+
+A computation needs to be made for every station/subfault pair. Afterwards the code will compute the synthetic resulting from applying a triangle source time function with rise time defined in the 8th column of the fault file `template.fault` (more on this later)
+
+10) Once the Green'f unction and synthetics are done then define the inversion parameters. To be continued...
