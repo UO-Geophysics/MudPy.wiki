@@ -34,6 +34,28 @@ or from ipython or Canopy you can run by typing
 
 You can check that the file tree has been created and that template files can be found in many of the directories. Please note that **re-running the parameter file with `init=1` will clobber everything**. 
 
-7) Unzip and copy the data found in `$MUD/run/example01.zip` into `/home/research/slip_inversion/example1.inv.py`
+7) Unzip and copy the data found in `$MUD/run/example01.zip` into 
+
+`/home/research/slip_inversion/example1/data/waveforms`
+
+8) Explore the data to see what length of Green's functions you will need. Let's use obspy for this, at the terminal type
+
+`>>>from obspy import read`
+
+And read in a data file, for example:
+
+`>>>st=read('/home/research/slip_inversion/example1/data/waveforms/FKS011.kdisp.e')
+
+Plot the waveform by typing:
+
+`>>>st.plot()`
+
+If the plot does not show you can also type:
+```
+>>>from matplotlib import pyplot as plt
+>>>plt.plot(st[0].times(),st[0].data)
+>>>plt.xlabel('Seconds')
+>>>plt.ylabel('Displacement (m)')
+```
 
 8) Setup the inversion parameters
