@@ -101,3 +101,5 @@ tsunNFFT=128 ; tsun_dt=4.0
 dk=0.1 ; pmin=0 ; pmax=1 ; kmax=20
 ################################################################################
 ```
+
+This will produce synthetics that are `NFFT*dt` seconds long. In this case this is 512 seconds, which given the length of our data should be long enough.
