@@ -24,3 +24,13 @@ solve=1
 ```
 
 And make sure `rupt_file` and `GF_list` are pointing to the right files. Run the parameter file and you will obtain statics or displacement waveforms at all the grid points. Depending on the complexity of the rupture file and the number of grid points and type of output requested this can take a good long while O(10ish hrs).
+
+## Make .dtopo file
+
+You should now see output in your project folder under `\output\forward_models\`. Now we need to process that output into a .dtopo file that GeoClaw can parse. For this purpose we will use `mudpy.forward.move_seafloor`, this function needs the topo/bathy x and y derivative grids as input in order to apply the horizontal advection effect. First you need to prepare your topo/bathy file.
+
+For example I have a netCDF .grd file named `maule_30.grd` that covers a region **larger** than what I need so first I cut it with GMT
+
+```
+gmt grdcut maule_30.grd -R286.75/288.45/-38.625/-33 -Gmaule_geoclaw.grd
+```
