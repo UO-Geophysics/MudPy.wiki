@@ -3,3 +3,12 @@ Assuming you already have a rupture model in the form of a .rupt file you prepar
 ## Generate grid of points
 
 The number of grid points is restricted by the header file `/src/fk/model.h` by the line `parameter(nlay=20, ndis=4000, nt=4096)`. In this case `ndis=4000` means 4000 points is the maximum allowed. You can change this but then will need to re-compile `fk`.
+
+Anyway, then make a .sta file with the grid points by doing:
+
+```
+from mudpy.clawtools import make_grid
+make_grid(-76,-71.5,-40,-31,0.1,0.1,'TG','/Users/dmelgar/Slip_inv/maule_gps/data/station_info/seafloorGF.sta')
+```
+
+This will make a .sta file with stations named TG0000, TG0001, etc. between (-76,-40) and (-71.5,-31) at 0.1 degree intervals in latitude and longitude and save it to the specified path
