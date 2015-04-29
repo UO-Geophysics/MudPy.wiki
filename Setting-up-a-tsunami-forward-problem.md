@@ -32,5 +32,24 @@ You should now see output in your project folder under `\output\forward_models\`
 For example I have a netCDF .grd file named `maule_30.grd` that covers a region **larger** than what I need so first I cut it with GMT
 
 ```
-gmt grdcut maule_30.grd -R286.75/288.45/-38.625/-33 -Gmaule_geoclaw.grd
+gmt grdcut maule_30.grd -R285.75/288.45/-38.625/-33 -Gmaule_geoclaw.grd
+```
+
+Now make the x derivative with
+
+```
+gmt grdgradient maule_geoclaw.grd -Gmaule_geoclaw_dx.grd -A90 -N
+```
+
+The `-A90` flag indicated the derivative is taken in the due east direction and the `-N` indicates it is normalized so that the amplitude is in the range +/- 1. Do the same for the y derivative (now in the north direction) by
+
+```
+gmt grdgradient maule_geoclaw.grd -Gmaule_geoclaw_dy.grd -A0 -N
+```
+
+You can quickly verify by plotting one of the output files using `mudpy.view.plot_grd` as
+
+```
+from mudpy import view
+view.plot_grd(u'/Users/dmelgar/DEMs/maule/maule_geoclaw_dx.grd',[-0.5,0.5],cmap=cm.seismic)
 ```
