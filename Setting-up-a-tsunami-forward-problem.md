@@ -11,7 +11,16 @@ from mudpy.clawtools import make_grid
 make_grid(-76,-71.5,-40,-31,0.1,0.1,'TG','/Users/dmelgar/Slip_inv/maule_gps/data/station_info/seafloorGF.sta')
 ```
 
+This will make a .sta file with stations named TG0000, TG0001, etc. between (-76,-40) and (-71.5,-31) at 0.1 degree intervals in latitude and longitude and save it to the specified path
+
 ## Generate GFs and synthetics
 
-Now do some text editting to change the .sta file from the previous step into .gflist file (sorry no automation for this yet). Load up `template.fwd.py` from the `run/` folder or a previos `.fwd.py` parameter file.
-This will make a .sta file with stations named TG0000, TG0001, etc. between (-76,-40) and (-71.5,-31) at 0.1 degree intervals in latitude and longitude and save it to the specified path
+Now do some text editing or scripting to change the .sta file from the previous step into .gflist file (sorry no automation for this yet). Load up `template.fwd.py` from the `run/` folder or a previous `.fwd.py` parameter file. Set the flags
+
+```
+make_green=1
+make_synthetics=1 
+solve=1 
+```
+
+And make sure `rupt_file` and `GF_list` are pointing to the right files. Run the parameter file and you will obtain statics or displacement waveforms at all the grid points. Depending on the complexity of the rupture file and the number of grid points and type of output requested this can take a good long while O(10ish hrs).
