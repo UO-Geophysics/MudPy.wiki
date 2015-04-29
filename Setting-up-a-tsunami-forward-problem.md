@@ -11,4 +11,7 @@ from mudpy.clawtools import make_grid
 make_grid(-76,-71.5,-40,-31,0.1,0.1,'TG','/Users/dmelgar/Slip_inv/maule_gps/data/station_info/seafloorGF.sta')
 ```
 
+## Generate GFs and synthetics
+
+Now do some text editting to change the .sta file from the previous step into .gflist file (sorry no automation for this yet). Load up `template.fwd.py` from the `run/` folder or a previos `.fwd.py` parameter file.
 This will make a .sta file with stations named TG0000, TG0001, etc. between (-76,-40) and (-71.5,-31) at 0.1 degree intervals in latitude and longitude and save it to the specified path
