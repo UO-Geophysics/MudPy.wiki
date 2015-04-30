@@ -56,7 +56,7 @@ You can quickly verify by plotting one of the output files using `mudpy.view.plo
 
 ## Make a coast_path file
 
-The topography effect shuld only be applied to points below the sea surface so it's important to create a path file that is very close to the coast in order to filter out which points will be affected by the topo effect and which won't. Make a path in Google Earth, save it as a **`.kml`** not a `.kmz` and then convert it to text with GMT by doing
+The topography effect should only be applied to points below the sea surface so it's important to create a path file that is very close to the coast in order to filter out which points will be affected by the topo effect and which won't. Make a path in Google Earth, save it as a **`.kml`** not a `.kmz` and then convert it to text with GMT by doing
 
 ```
 $ gmt kml2gmt coast_path.kml > coast_path.txt
