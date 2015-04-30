@@ -66,4 +66,12 @@ Make sure you edit out the `>` character in the header that GMT creates
 
 ## Make .dtopo file
 
-Now we need to process the grid output into a .dtopo file that GeoClaw can parse. For this purpose we will use `mudpy.forward.move_seafloor`, this function needs the topo/bathy x and y derivative grids as input in order to apply the horizontal advection effect. 
+Now we need to process the grid output into a .dtopo file that GeoClaw can parse. For this purpose we will use `mudpy.forward.move_seafloor`, this function needs the topo/bathy x and y derivative grids as input in order to apply the horizontal advection effect. Make sure you point `topo_dx_file` and `topo_dy_file` to the correct .grd absolute paths. Also point `coast_file` to the coast path file made with Google Earth. `tsun_dt` is the sampling rate at which you created the seafloor synthetics and `maxt` the maximum time you want output at. Once all these variables are defined simply run
+
+```
+from mudpy.forward import move_seafloor
+move_seafloor(home,project_name,run_name,topo_dx_file,topo_dy_file,tgf_file,
+        outname,time_epi,tsun_dt,maxt,coast_file,topo_effect=True,variance=None,static=False)
+```
+
+and that ought to do it. If the area is large and the time series long this can make a rather big file (several GB) so be weary. When the calculation is done you should see a `.dtopo` file in your project folder under `/output/forward_models/`.
