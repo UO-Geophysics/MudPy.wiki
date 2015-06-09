@@ -10,4 +10,4 @@ Nothing mysterious about this, make a grid of points on the seafloor, regular or
 
 #### 2. Assemble those GFs into GeoClaw dtopo files for the seafloor deformation associated with each subfault.
 
-For this step use `mudpy.inverse.make_tgf_dtopo`. It's almost an exact copy of `forward.move_seafloor` which is used to produce GeoClaw `.dtopo` files for tsunami initial conditions. Here you need to create a strike-slip and dip-slip `.dtopo` file for each subfault. Check out 
+For this step use `mudpy.inverse.make_tgf_dtopo`. It's almost an exact copy of `forward.move_seafloor` which is used to produce GeoClaw `.dtopo` files for tsunami initial conditions. Here you need to create a strike-slip and dip-slip `.dtopo` file for each subfault. Check out the [setting up a seafloor forward model](https://github.com/dmelgarm/MudPy/wiki/Setting-up-a-seafloor-motion-forward-problem) wiki for more information. Youw ill need to assemble a coastline file and topography gradient files for the advection effect. Once you ahve these you can run `make_tgf_dtopo`
