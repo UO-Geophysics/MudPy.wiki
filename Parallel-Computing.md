@@ -54,3 +54,5 @@ This makes things much, much faster, especially for large GF/synthetics runs lik
 Parallelization happens over the number of source points. The large source is broken up into smaller ones and each smaller source is distributed to one CPU. You can see how the source is broken up by looking in `/data/model_info/` you should see files labeled like `mpi_source.0.fault`,`mpi_source.1.fault`, etc.
 
 mpi4py is very robust so if you request GFs/synthetics for many different kinds of data and an error occurs the code will output some error messages and continue onto the next task, this is good, but **always check console output to see if everything ran successfully**.
+
+The output has changed from what you might be used to. It's untidy to have a bunch of cpus all printing to screen so everything has been streamlined.
