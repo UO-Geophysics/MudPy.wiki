@@ -14,7 +14,7 @@ This symbol `$` indicates things to type in your terminal, this `>>>` indicates 
 
 `$ pip install obspy`
 
-3) Verify the Obspy installation by typing `>>> import obspy` in python
+3) Verify the Obspy installation by typing `>>> import obspy` in python. No import errors means all's well.
 
 ### Setup Mudpy
 
