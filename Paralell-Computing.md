@@ -23,3 +23,13 @@ This number will be the maximum number of processors you can request computation
 
 If you already have a `.inv` parameter file you have been using for computation inser the line `ncpus=8` close to the top such that your file looks something like
 
+```
+G_from_file=0 # =0 read GFs and create a new G, =1 load G from file
+invert=0  # =1 runs inversion, =0 does nothing
+###############################################################################
+
+###############           Green function parameters               #############
+ncpus=8   #Number of available cores (set to ncpus=1 for serial)
+hot_start=0  #Start at a certain subfault number
+```
+
