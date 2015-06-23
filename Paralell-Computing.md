@@ -33,4 +33,14 @@ ncpus=8   #Number of available cores (set to ncpus=1 for serial)
 hot_start=0  #Start at a certain subfault number
 ```
 
-In newer versions of mudpy this argument will be required so se this to at elast `ncpus=1` for serial computation
+In newer versions of mudpy this argument will be required so se this to at elast `ncpus=1` for serial computation.
+
+You will also need to modify the function call at the end to include the `ncpus` argument like so
+
+```
+# Run green functions          
+if make_green==1 or make_synthetics==1:
+    runslip.inversionGFs(home,project_name,GF_list,tgf_file,fault_name,model_name,
+        dt,tsun_dt,NFFT,tsunNFFT,make_green,make_synthetics,dk,pmin,
+        pmax,kmax,beta,time_epi,hot_start,ncpus) 
+```
