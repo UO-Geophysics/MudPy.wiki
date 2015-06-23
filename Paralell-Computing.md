@@ -17,8 +17,9 @@ On linux type
 
 `nproc --all`
 
-This number will be the maximum number of processors you can request computation on.
+This number will be the maximum number of processors you can request computation on. For my laptop this is 8.
 
 ## Modifying the .inv parameter files
 
-If you already have 
+If you already have a `.inv` parameter file you have been using for computation inser the line `ncpus=8` close to the top such that your file looks something like
+
