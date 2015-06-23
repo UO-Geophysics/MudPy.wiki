@@ -33,3 +33,4 @@ ncpus=8   #Number of available cores (set to ncpus=1 for serial)
 hot_start=0  #Start at a certain subfault number
 ```
 
+In newer versions of mudpy this argument will be required so se this to at elast `ncpus=1` for serial computation
