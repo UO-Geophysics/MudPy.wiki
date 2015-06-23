@@ -39,4 +39,4 @@ $ make all
 
 10) Define the `MUD` environment variable by typing `$ export MUD = /path/to/mudpy/MudPy`. You might want to make this change permanent by adding that line to your `.bashrc` file.
 
-11) If you have a multi-core computer and you want to run parallel jobs you need to install mpi4py see the [parallel computing] entry for more details
+11) If you have a multi-core computer and you want to run parallel jobs you need to install mpi4py see the [parallel computing](https://github.com/dmelgarm/MudPy/wiki/Parallel-Computing) entry for more details
