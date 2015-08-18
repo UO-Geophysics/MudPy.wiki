@@ -4,14 +4,7 @@ Now that the folder structure has been created we need to setup the relevant fil
 
 A quick search of the literature reveals that for northern Chile and southern Peru a good 1D model can be found in Husen et al. (1999) which gives P and S wave velocities as:
 
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-|Thickness|Vs|Vp|
-|(km)|(km/s)|(km/s)|
+|Thickness (km)|Vs (km/s)|Vp (km/s)|
 | -------------------- |
 |3.0|2.990|5.210|
 |2.00|3.090|5.370|
