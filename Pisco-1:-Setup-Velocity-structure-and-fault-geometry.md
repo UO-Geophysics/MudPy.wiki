@@ -20,3 +20,10 @@ project_name='Pisco_insar'
 ```
 
 `home` is the folder where you will save all your slip inversions. This folder must already exist, if it doesn't, then create it. `project` will be a folder within your `home` folder that contains all the files and results for this inversion.
+
+Now run the parameter file by typing at your terminal:
+```
+$ python $MUD/examples/pisco/pisco_insar.py
+```
+
+Now check your file browser you should now have a new folder structure for this inversion.
