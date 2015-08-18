@@ -1,0 +1,1 @@
+The first step in any slip inversion si to assume a velocity structure model and a faulting geometry.
