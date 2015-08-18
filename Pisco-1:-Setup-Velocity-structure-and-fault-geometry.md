@@ -10,7 +10,9 @@ G_from_file=0# =0 read GFs and create a new G, =1 load G from file
 invert=0  # =1 runs inversion, =0 does nothing
 ```
 
-These are the control flags which determine what gets done when you run a parameter file, for now we are going to initalize the folder structure of a new project so edit the variables:
+These are the control flags which determine what gets done when you run a parameter file, for now we are going to initialize the folder structure of a new project so set them all to zero except for `init` (short for initialize) which msut be set to 1. 
+
+Now we are going to define the folders where the inversion data and results will be saved, edit the variables:
 
 ```
 home='/Users/dmelgar/Slip_inv/'
