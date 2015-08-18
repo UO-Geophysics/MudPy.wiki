@@ -2,28 +2,30 @@ Now that the folder structure has been created we need to setup the relevant fil
 
 ### Velocity structure
 
-A quick search of the literature reveals that for northern Chile and southern Peru a good 1D model can be found in Husen et al. (1999) which gives P and S wave velocities, that velocity model does **not** include density which is necessary for slip inversion. To compute density we use the empirical relation ρ=0.77+0.32*vVp:
+A quick search of the literature reveals that for northern Chile and southern Peru a good 1D model can be found in Husen et al. (1999) which gives P and S wave velocities, that velocity model does **not** include density which is necessary for slip inversion. To compute density we use the empirical relation ρ=0.77+0.32*Vp. We also need P and S wave attenuation (Qa and Qb), we use values of 1500 and 600 as recommended in Pritchard et al. (2007). We arrive at the following velocity model:
 
-|Thickness (km)|Vs (km/s)|Vp (km/s)|
-| ------ | ------ | -------- |
-3.0	2.990	5.210	1.727
-2.0	3.090	5.370	1.759
-2.0	3.190	5.550	1.791
-2.0	3.290	5.720	1.823
-2.0	3.390	5.890	1.855
-4.5	3.440	5.980	1.871
-5.0	3.750	6.800	1.970
-5.0	3.880	6.810	2.012
-5.0	3.940	6.950	2.031
-5.0	4.050	6.980	2.066
-5.0	4.110	7.110	2.085
-5.0	4.180	7.410	2.108
-5.0	4.300	7.690	2.146
-10.0	4.390	8.050	2.175
-10.0	4.730	8.480	2.284
-0.0	4.780	8.480	2.300
+|Thickness (km)|Vs (km/s)|Vp (km/s)|Qb|Qa| 
+| ------ | ------ | -------- | --- | ---|
+|2.990|	5.210|	1.727|	600|	1500
+|3.090|	5.370|	1.759|	600|	1500
+|3.190|	5.550|	1.791|	600|	1500
+|3.290|	5.720|	1.823|	600|	1500
+|3.390|	5.890|	1.855|	600|	1500
+|3.440|	5.980|	1.871|	600|	1500
+|3.750|	6.800|	1.970|	600|	1500
+|3.880|	6.810|	2.012|	600|	1500
+|3.940|	6.950|	2.031|	600|	1500
+|4.050|	6.980|	2.066|	600|	1500
+|4.110|	7.110|	2.085|	600|	1500
+|4.180|	7.410|	2.108|	600|	1500
+|4.300|	7.690|	2.146|	600|	1500
+|4.390|	8.050|	2.175|	600|	1500
+|4.730|	8.480|	2.284|	600|	1500
+|4.780|	8.480|	2.300|	600|	1500
 
 
 ### References
 
 Husen, S., Kissling, E., Flueh, E., & Asch, G. (1999). Accurate hypocentre determination in the seismogenic zone of the subducting Nazca Plate in northern Chile using a combined on-/offshore network. Geophysical Journal International, 138(3), 687-701.
+
+Pritchard, M. E., E. O. Norabuena, C. Ji, R. Boroschek, D. Comte, M. Simons, T. Dixon, and P. A. Rosen (2007), Teleseismic, geodetic, and strong motion constraints on slip from recent southern Peru subduction zone earthquakes, J. Geophys. Res., 112, B03307
