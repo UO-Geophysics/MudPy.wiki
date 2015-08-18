@@ -25,7 +25,7 @@ Now we must decide on a velocity structure for the Pisco region. A quick search 
 |4.730|	8.480|	2.284|	600|	1500
 |4.780|	8.480|	2.300|	600|	1500
 
-I have already created this `.mod` file it should be in `examples/pisco` you need to copy it into `home/project_name/structure`. Mudpy will look for `.mod` files in this folder, you cannot put `.mod` files anywhere else.
+I have already created this `.mod` file it should be in `examples/pisco/pisco.mod` you need to copy it into `home/project_name/structure`. Mudpy will look for `.mod` files in this folder, you **cannot** put `.mod` files anywhere else.
 
 ### References
 
