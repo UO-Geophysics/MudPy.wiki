@@ -1,4 +1,4 @@
-Please consult the Mudpy installation wiki to make sure you ahve all the necessary codes running. If everything is ok then continue on.
+Please consult the [Mudpy installation](https://github.com/dmelgarm/MudPy/wiki) wiki to make sure you have all the necessary codes running. If everything is ok then continue on.
 
 Now we will create a parameter file for the inverse problem and to use it to setup the folder structure. For the Pisco event I've created a template file `pisco_insar.inv.py` in the `examples/pisco` folder.
 
