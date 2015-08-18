@@ -1,4 +1,6 @@
-The first step in any slip inversion is to assume a velocity structure model and a faulting geometry. However, before that we must start by creating a parameter file for an inverse problem. For the Pisco event I've created a template file `pisco_insar.inv.py` in the `examples/pisco` folder.
+Please consult the Mudpy installation wiki to make sure you ahve all the necessary codes running. If everything is ok then continue on.
+
+Now we will create a parameter file for the inverse problem and to use it to setup the folder structure. For the Pisco event I've created a template file `pisco_insar.inv.py` in the `examples/pisco` folder.
 
 Open this file and notice the block of code:
 
