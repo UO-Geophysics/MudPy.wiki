@@ -49,8 +49,14 @@ You can make a quick plot of the location of the subfault centers to check that 
 >>> from matplotlib import pyplot as plt
 >>> lonlat=genfromtxt(u'/Users/dmelgar/Slip_inv/Pisco_insar/data/model_info/pisco_10km.fault',usecols=[1,2])
 >>> plt.scatter(lonlat[:,0],lonlat[:,1])
+>>> plt.scatter(-76.509,-13.354,c='r',s=100)
+>>> plt.axis('equal')
 >>> plt.show()
 ```
+
+This should make the following plot (the red circle is the hypocenter):
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/piscofault.png)
 
 
 
