@@ -27,6 +27,20 @@ Now we must decide on a velocity structure for the Pisco region. A quick search 
 
 I have already created this `.mod` file it should be in `examples/pisco/pisco.mod` you need to copy it into `home/project_name/structure`. Mudpy will look for `.mod` files in this folder, you **cannot** put `.mod` files anywhere else.
 
+### Making the fault geometry
+
+There is a function `forward.makefault` that you can use to make a fault geometry (.fault) file in the format needed by mudpy. We will use the GlobalCMT moment tensor fault geometry and make a fault that has 10x10km subfaults. But first specify where youa re goping to save the fault geometry file:
+
+```
+>>> fout=u'/Users/dmelgar/Slip_inv/Pisco_insar/data/model_info/pisco_10km.fault'
+```
+
+The fault geometry file **has to be in this folder** mudpy will look for it here. Now make the file by typing
+
+```
+>>> from mudpy import forward
+>>> forward.makefault(fout,strike=321,dip=28,nstrike=40,dx_dip=10,dx_strike=10,epicenter=[-76.509,-13.354,39],num_updip=7,num_downdip=4,rise_time=5)
+```
 ### References
 
 Husen, S., Kissling, E., Flueh, E., & Asch, G. (1999). Accurate hypocentre determination in the seismogenic zone of the subducting Nazca Plate in northern Chile using a combined on-/offshore network. Geophysical Journal International, 138(3), 687-701.
