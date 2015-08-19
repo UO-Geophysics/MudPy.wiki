@@ -41,6 +41,19 @@ The fault geometry file **has to be in this folder** mudpy will look for it here
 >>> from mudpy import forward
 >>> forward.makefault(fout,strike=321,dip=28,nstrike=40,dx_dip=10,dx_strike=10,epicenter=[-76.509,-13.354,39],num_updip=7,num_downdip=4,rise_time=5)
 ```
+
+You can make a quick plot of the location of the subfault centers to check that it covers the area youd esire by doing:
+
+```
+>>> from numpy import genfromtxt
+>>> from matplotlib import pyplot as plt
+>>> lonlat=genfromtxt(u'/Users/dmelgar/Slip_inv/Pisco_insar/data/model_info/pisco_10km.fault',usecols=[1,2])
+>>> plt.scatter(lonlat[:,0],lonlat[:,1])
+>>> plt.show()
+```
+
+
+
 ### References
 
 Husen, S., Kissling, E., Flueh, E., & Asch, G. (1999). Accurate hypocentre determination in the seismogenic zone of the subducting Nazca Plate in northern Chile using a combined on-/offshore network. Geophysical Journal International, 138(3), 687-701.
