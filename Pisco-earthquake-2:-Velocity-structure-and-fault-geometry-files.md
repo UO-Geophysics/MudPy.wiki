@@ -58,7 +58,7 @@ This should make the following plot (the red circle is the hypocenter):
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/piscofault.png)
 
-
+This fault model looks good, it has 480 subfaults and it covers what we now know was the rupture area, but the earthquake was unilateral to the south so we might want to trim the northern faults, this also makes the inversion faster by reducing the number of parameters. To trim the northern faults we can do:
 
 ### References
 
