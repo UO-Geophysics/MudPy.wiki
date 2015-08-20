@@ -29,10 +29,10 @@ I have already created this `.mod` file it should be in `examples/pisco/pisco.mo
 
 ### Making the fault geometry
 
-There is a function `forward.makefault` that you can use to make a fault geometry (.fault) file in the format needed by mudpy. We will use the GlobalCMT moment tensor fault geometry and make a fault that has 10x10km subfaults. But first specify where youa re goping to save the fault geometry file:
+There is a function `forward.makefault` that you can use to make a fault geometry (.fault) file in the format needed by mudpy. We will use the GlobalCMT moment tensor fault geometry and make a fault that has 10x10km subfaults. But first specify where you are going to save the fault geometry file:
 
 ```
->>> fout=u'/Users/dmelgar/Slip_inv/Pisco_insar/data/model_info/pisco_10km.fault'
+>>> fout='/Users/dmelgar/Slip_inv/Pisco_insar/data/model_info/pisco_10km.fault'
 ```
 
 The fault geometry file **has to be in this folder** mudpy will look for it here. Now make the file by typing
