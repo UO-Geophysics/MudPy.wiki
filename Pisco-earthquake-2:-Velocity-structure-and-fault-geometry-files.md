@@ -77,7 +77,7 @@ This fault model looks good, it has 40x12 subfaults (480 total) and it covers wh
 >>> savetxt('/Users/dmelgar/Slip_inv/Pisco_insar/data/model_info/pisco_10km.fault',fault,fmt='%i\t%.6f\t%.6f\t%.3f\t%i\t%i\t%.1f\t%.1f\t%.2f\t%.2f')
 ```
 
-Now the fault model is unilateral and has only 264 subfaults. You can plot it to check the geometry, again, teh red circle is the hypocenter.
+Now the fault model is unilateral and has only 264 subfaults. You can plot it to check the geometry, again, the red circle is the hypocenter.
 
 ```
 >>> from matplotlib import pyplot as plt
