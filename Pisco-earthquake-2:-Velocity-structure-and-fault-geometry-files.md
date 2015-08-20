@@ -61,6 +61,7 @@ This should make the following plot (the red circle is the hypocenter):
 This fault model looks good, it has 40x12 subfaults (480 total) and it covers what we now know was the rupture area, but the earthquake was unilateral to the south so we might want to trim the northern faults, this also makes the inversion faster by reducing the number of parameters. Let's say we want to trim 18 columns of faults to the north, to do this we can do:
 
 ```
+>>> from numpy import genfromtxt,savetxt,arange,r_
 >>> fault=genfromtxt(u'/Users/dmelgar/Slip_inv/Pisco_insar/data/model_info/pisco_10km.fault')
 >>> ndip=12
 >>> nstrike=40
@@ -76,7 +77,7 @@ This fault model looks good, it has 40x12 subfaults (480 total) and it covers wh
 >>> savetxt('/Users/dmelgar/Slip_inv/Pisco_insar/data/model_info/pisco_10km.fault',fault,fmt='%i\t%.6f\t%.6f\t%.3f\t%i\t%i\t%.1f\t%.1f\t%.2f\t%.2f')
 ```
 
-Now the fault model is unilateral and has only 264 subfaults. You can plot it to check the geometry
+Now the fault model is unilateral and has only 264 subfaults. You can plot it to check the geometry, again, teh red circle is the hypocenter.
 
 ```
 >>> from matplotlib import pyplot as plt
@@ -87,6 +88,8 @@ Now the fault model is unilateral and has only 264 subfaults. You can plot it to
 ```
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/piscofault_small.png)
+
+Again, you should confirm that the file is in `$MUD/Pisco_insar/data/model_infopisco_10km.fault`. Next we'll look at preparing the InSAR data.
 
 ### References
 
