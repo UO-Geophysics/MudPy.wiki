@@ -89,7 +89,7 @@ Now the fault model is unilateral and has only 264 subfaults. You can plot it to
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/piscofault_small.png)
 
-Again, you should confirm that the file is in `$MUD/Pisco_insar/data/model_infopisco_10km.fault`. Next we'll look at preparing the InSAR data.
+Again, you should confirm that the file is in `$MUD/Pisco_insar/data/model_info/pisco_10km.fault`. Next we'll look at preparing the InSAR data.
 
 ### References
 
