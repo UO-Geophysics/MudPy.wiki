@@ -1,0 +1,1 @@
+The InSAR scene for this event has about 12 million points. It's not feasible to inver this many points so we must subsample the data. 
