@@ -58,7 +58,35 @@ This should make the following plot (the red circle is the hypocenter):
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/piscofault.png)
 
-This fault model looks good, it has 480 subfaults and it covers what we now know was the rupture area, but the earthquake was unilateral to the south so we might want to trim the northern faults, this also makes the inversion faster by reducing the number of parameters. To trim the northern faults we can do:
+This fault model looks good, it has 40x12 subfaults (480 total) and it covers what we now know was the rupture area, but the earthquake was unilateral to the south so we might want to trim the northern faults, this also makes the inversion faster by reducing the number of parameters. Let's say we want to trim 18 columns of faults to the north, to do this we can do:
+
+```
+>>> fault=genfromtxt(u'/Users/dmelgar/Slip_inv/Pisco_insar/data/model_info/pisco_10km.fault')
+>>> ndip=12
+>>> nstrike=40
+>>> good_faults=arange(0,nstrike-18) #We want to throw away the first 18 columns of subfaults
+>>> keep_faults=good_faults.copy() #Initialize
+>>> for k in range(ndip-1):
+>>>    keep_faults=r_[keep_faults,good_faults+nstrike*(k+1)]
+>>> #Ok now throw away faults you don't want
+>>> fault=fault[keep_faults,:]
+>>> #Renumber the faults so the numbers are consecutive
+>>> fault[:,0]=arange(1,len(fault)+1)
+>>> #Save to file
+>>> savetxt('/Users/dmelgar/Slip_inv/Pisco_insar/data/model_info/pisco_10km.fault',fault,fmt='%i\t%.6f\t%.6f\t%.3f\t%i\t%i\t%.1f\t%.1f\t%.2f\t%.2f')
+```
+
+Now the fault model is unilateral and has only 264 subfaults. You can plot it to check the geometry
+
+```
+>>> from matplotlib import pyplot as plt
+>>> fault=genfromtxt(u'/Users/dmelgar/Slip_inv/Pisco_insar/data/model_info/pisco_10km.fault')
+>>> plt.scatter(fault[:,1],fault[:,2])
+>>> plt.scatter(-76.509,-13.354,c='r',s=100)
+>>> plt.axis('equal')
+```
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/piscofault_small.png)
 
 ### References
 
