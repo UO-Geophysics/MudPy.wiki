@@ -42,7 +42,6 @@ Each InSAR subsampled point is treated like an individual "station" as if it wer
 This should create the following plot. This is just to verify that you are using the correct file and everything looks ok.
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/qtree_verify.png)
-### References
 
 The variable `prefix` should be a 2 letter code that will be used for the "station" names of each InSAR point. In this case I have used "PI". Now you should look in `$MUD/data/statics` you should have 1413 files labeled `PI000.los`, `PI0001.los`, `PI0002.los` and so on. These are the individual station files which will be used by the inversion. If you open one of these files its contents should be:
 
@@ -51,6 +50,20 @@ The variable `prefix` should be a 2 letter code that will be used for the "stati
 7.095550000000000468e-02 2.756000000000000116e-01 9.613000000000000433e-01 4.527999999999999803e-01
 ```
 
-The first number is the LOS change, the data, and the enxt three numbers are the north, east and up components of the LOS unit vector that describes the look direction of the SAR instrument.
+The first number is the LOS change, the data, and the next three numbers are the north, east and up components of the LOS unit vector that describes the look direction of the SAR instrument. FInally also notice that this should have generated a `.gflist` file in `$MUD/data/station_info/insar_los.gflist`. We haven't discussed this file, it's the most important file in MudPy, it's main control file for the inversion, it's first few rows should look something like this:
+
+```
+#station	lat	lon	static	disp	vel	tsun	strain	Static file	 displacement file	 velocity file	tsunami file	strain file	static sigmas(n	e	u)	displacement sigmas(n	e	u)	velocity sigmas(n	e	u)	tsunami sigma	strain sigmas(5 components?)
+PI0000	-76.448800	-13.839300	0	0	0	0	1	/foo/bar	/foo/bar	/foo/bar	/foo/bar	/Users/dmelgar/Slip_inv/Pisco_insar/data/statics/PI0000.los	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+PI0001	-76.448800	-13.834700	0	0	0	0	1	/foo/bar	/foo/bar	/foo/bar	/foo/bar	/Users/dmelgar/Slip_inv/Pisco_insar/data/statics/PI0001.los	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+PI0002	-76.448800	-13.830200	0	0	0	0	1	/foo/bar	/foo/bar	/foo/bar	/foo/bar	/Users/dmelgar/Slip_inv/Pisco_insar/data/statics/PI0002.los	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+PI0003	-76.445200	-13.843800	0	0	0	0	1	/foo/bar	/foo/bar	/foo/bar	/foo/bar	/Users/dmelgar/Slip_inv/Pisco_insar/data/statics/PI0003.los	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+PI0004	-76.445200	-13.839300	0	0	0	0	1	/foo/bar	/foo/bar	/foo/bar	/foo/bar	/Users/dmelgar/Slip_inv/Pisco_insar/data/statics/PI0004.los	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+PI0005	-76.441500	-13.843800	0	0	0	0	1	/foo/bar	/foo/bar	/foo/bar	/foo/bar	/Users/dmelgar/Slip_inv/Pisco_insar/data/statics/PI0005.los	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+```
+
+Next we'll look at computing the Green's functions and starting the inversion.
+
+### References
 
 Lohman, R. B., & Simons, M. (2005). Some thoughts on the use of InSAR data to constrain models of surface deformation: Noise structure and data downsampling. Geochemistry, Geophysics, Geosystems, 6(1).
