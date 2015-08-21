@@ -25,10 +25,14 @@ This produces **416** subsampled grids or points. This is a bit small, a good nu
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/qtree_high.png)
 
-This has 1431 points, much better. Notice that in the "flat" areas where the LOS measurememtns aren't changing much there are fewer points, but int he regions of abrupt changes there are more points. This si why QuadTree is preferable over just regular subsampling. This will have also saved a file with this information in `$MUD/Pisco_insar/data/los_qtree.txt` with the subsampled data.
+This has 1431 points, much better. Notice that in the "flat" areas where the LOS measurements aren't changing much there are fewer points, but int he regions of abrupt changes there are more points. This si why QuadTree is preferable over just regular subsampling. This will have also saved a file with this information in `$MUD/Pisco_insar/data/los_qtree.txt` with the subsampled data.
 
-Each InSAR subsampled point is treated like an individual "station" as if it were a GPS measurement of the static offset. The final step in preparing the InSAR data is then to make individual `.los` files for every subsampled point and palce them in the correct folder.
+Each InSAR subsampled point is treated like an individual "station" as if it were a GPS measurement of the static offset. The final step in preparing the InSAR data is then to make individual `.los` files for every subsampled point and place them in the correct folder. For this we return to python, MudPy has an `insartools` module which can be used here simply do:
 
+```
+>>> from mudpy import insartools
+>>> 
+```
 ### References
 
 Lohman, R. B., & Simons, M. (2005). Some thoughts on the use of InSAR data to constrain models of surface deformation: Noise structure and data downsampling. Geochemistry, Geophysics, Geosystems, 6(1).
