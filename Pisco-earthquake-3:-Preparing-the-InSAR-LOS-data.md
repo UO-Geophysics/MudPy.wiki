@@ -31,8 +31,17 @@ Each InSAR subsampled point is treated like an individual "station" as if it wer
 
 ```
 >>> from mudpy import insartools
->>> 
+>>> home='/Users/dmelgar/Slip_inv/'
+>>> project_name='Pisco_insar'
+>>> quadtree_file='/Users/dmelgar/Slip_inv/Pisco_insar/data/los_qtree.txt'
+>>> gflist_file='/Users/dmelgar/Slip_inv/Pisco_insar/data/station_info/insar_los.gflist'
+>>> prefix='PI'
+>>> insartools.quadtree2mudpy(home,project_name,quadtree_file,gflist_file,prefix)
 ```
+
+This should create the following plot. This is just to verify that you are using the correct file and everything looks ok.
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/qtree_verify.png)
 ### References
 
 Lohman, R. B., & Simons, M. (2005). Some thoughts on the use of InSAR data to constrain models of surface deformation: Noise structure and data downsampling. Geochemistry, Geophysics, Geosystems, 6(1).
