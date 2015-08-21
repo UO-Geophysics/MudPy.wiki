@@ -44,4 +44,13 @@ This should create the following plot. This is just to verify that you are using
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/qtree_verify.png)
 ### References
 
+The variable `prefix` should be a 2 letter code that will be used for the "station" names of each InSAR point. In this case I have used "PI". Now you should look in `$MUD/data/statics` you should have 1413 files labeled `PI000.los`, `PI0001.los`, `PI0002.los` and so on. These are the individual station files which will be used by the inversion. If you open one of these files its contents should be:
+
+```
+# LOS(m),los unit vector (positive towards satellite) n,e,u
+7.095550000000000468e-02 2.756000000000000116e-01 9.613000000000000433e-01 4.527999999999999803e-01
+```
+
+The first number is the LOS change, the data, and the enxt three numbers are the north, east and up components of the LOS unit vector that describes the look direction of the SAR instrument.
+
 Lohman, R. B., & Simons, M. (2005). Some thoughts on the use of InSAR data to constrain models of surface deformation: Noise structure and data downsampling. Geochemistry, Geophysics, Geosystems, 6(1).
