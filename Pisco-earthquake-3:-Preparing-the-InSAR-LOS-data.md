@@ -17,15 +17,17 @@ maxdim=256
 thresh=0.02
 ```
 
-`mindim` and `maxdim` specify the minimum and maximum size (in pixels) that each QuadTree can be. You don;t need to change these by much. The important parameter is `thresh` this specifies the varaince change before refinement takes place. If thresh is low, there will be lots of points produced. If thresh is high fewer points will be produced. For example if `thresh=0.04` we get the following subsampled scene:
+`mindim` and `maxdim` specify the minimum and maximum size (in pixels) that each QuadTree can be. You don;t need to change these by much. The important parameter is `thresh` this specifies the varaince change before refinement takes place. If thresh is low, there will be lots of points produced. If thresh is high fewer points will be produced. For example if `thresh=0.05` we get the following subsampled scene:
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/qtree_low.png)
 
-This produces **327** subsampled grids or points. This is a bit small, a good number for MudPy is somewhere between 1000-2000 InSAR points, so we set `thresh=0.02` and we get the following scene
+This produces **416** subsampled grids or points. This is a bit small, a good number for MudPy is somewhere between 1000-2000 InSAR points, so we set `thresh=0.025` and we get the following scene
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/qtree_high.png)
 
-This has 1243 points, much better. This will have also saved a file with this information in `$MUD/Pisco_insar/data/los_qtree.txt` with the subsampled data.
+This has 1431 points, much better. Notice that in the "flat" areas where the LOS measurememtns aren't changing much there are fewer points, but int he regions of abrupt changes there are more points. This si why QuadTree is preferable over just regular subsampling. This will have also saved a file with this information in `$MUD/Pisco_insar/data/los_qtree.txt` with the subsampled data.
+
+Each InSAR subsampled point is treated like an individual "station" as if it were a GPS measurement of the static offset. The final step in preparing the InSAR data is then to make individual `.los` files for every subsampled point and palce them in the correct folder.
 
 ### References
 
