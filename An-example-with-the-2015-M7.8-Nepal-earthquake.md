@@ -40,3 +40,7 @@ You need 3 auxiliary files to run the inversion (i) a fault geometry file (ii) a
  (ii) `avouac.mod` is the Earth structure model and should be placed in `home/project_name/structure/`
 
 (iii) `nepal_simple_v2.gflist` is the GFlist file and should go in `home/project_name/data/station_info/`
+
+### Step 4: Copy the waveform data
+
+Now you need data to invert! I've provided 5Hz GPS waveforms in `$MUD/examples/nepal_inverse/data/`. There is data for 5 sites and three components of motion. These are provided as [SAC files](https://ds.iris.edu/files/sac-manual/manual/file_format.html). Copy all the data into `home/project_name/data/waveforms`
