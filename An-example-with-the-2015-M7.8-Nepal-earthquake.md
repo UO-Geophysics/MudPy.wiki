@@ -6,7 +6,7 @@ Parameter files used for inversion have a .inv extension. This is not required I
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/folder1.png)
 
-### Edit the parameter file and run it with `init = 0`
+### Step 2: Edit the parameter file and run it with `init = 0`
 
 Open the `nepal_version_2.inv.py` file and change the variables that define where the inversion results and auxiliary files will be. This is a different folder than where you save your parameter files, like so:
 
@@ -29,3 +29,12 @@ Open the `nepal_version_2.inv.py` file and change the variables that define wher
 You should now see the entire inversion project folder structure. On my system it looks like this:
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/folder2.png)
+
+
+### Step 3: Copy the relevant auxiliary files into the new folder structure
+
+You need 3 auxiliary files to run the inversion (i) a fault geometry file (ii) a layered Earth structure file and (iii) a Green's function list file (GFlist) that specifies the station locations and types of data. MudPy requires the auxiliary files to be in specific locations so from `$MUD/examples/nepal_inverse/` copy the following files:
+
+  (i) `nepal_10.fault` is the fault geometry and should be placed in `home/project_name/data/model_info/`
+ (ii) `avouac.mod` is the Earth structure model and should be placed in `home/project_name/structure/`
+(iii) `nepal_simple_v2.gflist` is the GFlist file and should go in `home/project_name/data/station_info/`
