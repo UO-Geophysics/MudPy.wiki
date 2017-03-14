@@ -14,3 +14,13 @@ Open the `nepal_version_2.inv.py` file and change the variables that define wher
     project_name='Nepal_example'
     run_name='example'
 
+`home` is where all the different inversions will live. `project_name` will be the folder name for this inversion project, and `run_name` will be the name of the inversion output files. After this is done set the flags to **only initalize the folder structure** by doing:
+
+    init=1 #Initalize project
+    make_green=0 #Compute GFs
+    make_synthetics=0 #Compute synthetics for a given model at given stations
+    G_from_file=0# =0 read GFs and create a new G, =1 load G from file
+    invert=0  # =1 runs inversion, =0 does nothing
+
+**Nothing else matters for now.** Next step is to run it. Go to the terminal and run the script by typing:
+     python /Users/dmelgar/code/MudPy/examples/nepal_inverse/nepal_version2.inv.py
