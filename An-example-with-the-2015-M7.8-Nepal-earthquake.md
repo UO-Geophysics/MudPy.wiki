@@ -120,13 +120,35 @@ The output files will be in `home/project_name/output/inverse_models/models` her
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/folder3.png)
 
-Because we asked for 20 different values of the regularization parameter there will be 20 sets of output files labeled `0000` through `0019`. Look at the .log files, we know the Nepal earthquake had a mgnitude of M7.8 so we would like an inversion close tot hat value. The file `example.0010.log` should look like:
+Because we asked for 20 different values of the regularization parameter there will be 20 sets of output files labeled `0000` through `0019`. Look at the .log files, we know the Nepal earthquake had a mgnitude of M7.8 so we would like an inversion close tot hat value. The file `example.0012.log` should look like:
 
 ```
-
+Project: Nepal_example
+Run name: example
+Run number: 0012
+Velocity model: avouac.mod
+Fault model: nepal_10.fault
+G name: nepal
+GF list: nepal_simple_v2.gflist
+Solver: nnls
+lambda_spatial = 0.78475997035146106
+lambda_temporal = 0.0
+Beta(degs) = 45
+Mean rupture velocity (km/s) = 3.2
+Number of rupture windows = 1
+L2 = 1.0776498818937843
+VR static(%) = nan
+VR displacement(%) = 77.469276358268516
+VR velocity(%) = nan
+VR tsunami(%) = nan
+VR InSAR LOS(%) = nan
+Lm = 24.947717300397361
+ABIC = 32900.955540993862
+M0(N-m) = 1.0163035547271009e+21
+Mw = 7.9380156297427131
 ```
 
-This is close to the target magnitude and has a variance reduction of XX for the displacement waveforms. 100% is a perfect fit so that value is quite high and a good sign. Now let's plot the waveform fits and the slip model.
+This is close to the target magnitude and has a variance reduction of 77.4% for the displacement waveforms. 100% is a perfect fit so that value is quite high and a good sign. Now let's plot the waveform fits and the slip model.
 
 
 ### Step 9: Explore the solutions with some plots
@@ -137,7 +159,7 @@ At your terminal start an ipython shell by typing
 ipython
 ```
 
-Then load the plotting functions by doing
+Then within this ipython shell load the plotting functions by doing
 
 ```
 from mudpy import view
@@ -145,3 +167,24 @@ from mudpy import view
 
 Plot the waveform fits by doing
 
+```
+view.synthetics(home,project_name,'example','0012','nepal_simple_v2.gflist','d',None,[0.5],[0,60],'lon',1,'gps')
+```
+
+This should make the following plot:
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/nepal_fits.png)
+
+The black lines are the data used in the inversion and the red lines are what is predicted by the model. The peak values are indicated by the numbers next to each waveform.
+
+You can also make a quick and dirty plot of the slip distribution by doing:
+
+```
+view.slip3D('/Users/dmelgar/Slip_inv/Nepal_example/output/inverse_models/models/example.0012.inv')
+```
+
+which should make this plot:
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/nepal_slip.png)
+
+Is this model good enough? That's up to each researcher. This is a good start, but you can see
