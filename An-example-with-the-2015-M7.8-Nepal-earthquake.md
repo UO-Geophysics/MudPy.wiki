@@ -61,8 +61,45 @@ CHLM	85.3141	28.2072	0	1	0	0	0	/foo/bar	/Users/dmelgar/Slip_inv/Nepal_example/da
 
 The five numbers `0	1	0	0	0` indicate the data type. These stations are all labeled as displacement waveforms. One station can have multiple data types. There are 5 columns that specify where the waveform (or static data) for that station lives. You'll note 4 of those columns are just empty place holders labeled `/foo/bar/` this is just to indicate there's no data for that data type. Change the displacement column (as above) to point to where you are keeping the waveform data.
 
-### Step 6 edit the inversion parameters
+### Step 6: Edit the inversion parameters
 
-The parameter file should work as described. It will calculate 5Hz Green functions and synthetics and lowpass filter them to 0.5Hz. It will use Laplacian spatial smoothing (regularization) and it will try 20 values of regularization strenght (the regularization parameter) logarithmically spaced between 10^-2 and 10^1. The epicenter are already defined and it will assume a rupture velocity of 3.2km/s and use only a single time window. These are all aprameters to be changed and explored to find better fits to the data but for now do not change them.
+The parameter file should work as provided. It will calculate 5Hz Green functions and synthetics and lowpass filter them to 0.5Hz. It will use Laplacian spatial smoothing (regularization) and it will try 20 values of regularization strength (the regularization parameter) logarithmically spaced between 10^-2 and 10^1. The epicenter are already defined and it will assume a rupture velocity of 3.2km/s and use only a single time window. These are all parameters to be changed and explored to find better fits to the data but for now do not change them.
 
-In preparation to run the inversion the path of least resistance is to set `ncpus=1` this will use only 1 core on your machine and make the ivnersion a bit slow but should work fine. If you get tired of the inversion being slow take a look at [this wiki entry](https://github.com/dmelgarm/MudPy/wiki/Parallel-Computing) on how to enable parallel processing. Most modern laptops, for example, have 4-12 cores that you can use all at once.
+In preparation to run the inversion the path of least resistance is to set `ncpus=1` this will use only 1 core on your machine and make the inversion a bit slow but should work fine. If you get tired of the inversion being slow take a look at [this wiki entry](https://github.com/dmelgarm/MudPy/wiki/Parallel-Computing) on how to enable parallel processing. Most modern laptops, for example, have 4-12 cores that you can use all at once.
+
+### Step 7: Compute the Green's functions and synthetics
+
+In the parameter file set:
+```
+init=0 #Initalize project
+make_green=1 #Compute GFs
+make_synthetics=1 #Compute synthetics for a given model at given stations
+G_from_file=0# =0 read GFs and create a new G, =1 load G from file
+invert=0  # =1 runs inversion, =0 does nothing
+```
+
+Then run from the terminal by typing:
+
+```
+python /Users/dmelgar/code/MudPy/examples/nepal_inverse/nepal_version2.inv.py
+```
+
+This will will calculate the Gfs and synthetics. You can se the output in `home/project_name/GFs/dynamic/`
+
+### Step 8: Run the inversion
+
+In the parameter file set:
+```
+init=0 #Initalize project
+make_green=0 #Compute GFs
+make_synthetics=0 #Compute synthetics for a given model at given stations
+G_from_file=0# =0 read GFs and create a new G, =1 load G from file
+invert=1  # =1 runs inversion, =0 does nothing
+```
+
+And once again run from the terminal:
+
+```
+python /Users/dmelgar/code/MudPy/examples/nepal_inverse/nepal_version2.inv.py
+```
+
