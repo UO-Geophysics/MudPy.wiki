@@ -119,3 +119,29 @@ Running inversion 16 of 20 at regularization levels: ls =2.3357214690901213 , lt
 The output files will be in `home/project_name/output/inverse_models/models` here's what it looks like for me
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/folder3.png)
+
+Because we asked for 20 different values of the regularization parameter there will be 20 sets of output files labeled `0000` through `0019`. Look at the .log files, we know the Nepal earthquake had a mgnitude of M7.8 so we would like an inversion close tot hat value. The file `example.0010.log` should look like:
+
+```
+
+```
+
+This is close to the target magnitude and has a variance reduction of XX for the displacement waveforms. 100% is a perfect fit so that value is quite high and a good sign. Now let's plot the waveform fits and the slip model.
+
+
+### Step 9: Explore the solutions with some plots
+
+At your terminal start an ipython shell by typing
+
+```
+ipython
+```
+
+Then load the plotting functions by doing
+
+```
+from mudpy import view
+```
+
+Plot the waveform fits by doing
+
