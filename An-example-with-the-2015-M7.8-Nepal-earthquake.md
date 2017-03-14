@@ -49,6 +49,7 @@ Now you need data to invert! I've provided 5Hz GPS waveforms in `$MUD/examples/n
 
 **You need to edit the file by hand**. The GFlist file should reflect the type of data that each waveform corresponds to (displacement, velocity, tsunami, etc.) and where the data is. The GFlist file for my system looks like:
 
+```
 #station	lon    lat	"static,disp,vel,tsun,insar"									"Static file, displacement file, velocity file,tsunami file,insar file"															"static sigmas(n,e,u),displacement sigmas(n,e,u),velocity sigmas(n,e,u),tsunami sigma,tsunami sigma"	
 KKN4	85.2788	27.8008	0	1	0	0	0	/foo/bar	/Users/dmelgar/Slip_inv/Nepal_example/data/waveforms/KKN4.disp	/foo/bar	/foo/bar	/foo/bar	1	1	1	1.0 1.0 1.0	1	1	1	0	0	0	0	1	0
 NAST	85.3277	27.6567	0	1	0	0	0	/foo/bar	/Users/dmelgar/Slip_inv/Nepal_example/data/waveforms/NAST.disp	/foo/bar	/foo/bar	/foo/bar	1	1	1	1.0 1.0 1.0	1	1	1	0	0	0	0	1	0
@@ -56,3 +57,4 @@ RMTE	86.5971	26.991	0	1	0	0	0	/foo/bar	/Users/dmelgar/Slip_inv/Nepal_example/dat
 SNDL	85.7989	27.3849	0	1	0	0	0	/foo/bar	/Users/dmelgar/Slip_inv/Nepal_example/data/waveforms/SNDL.disp	/foo/bar	/foo/bar	/foo/bar	1	1	1	1.0 1.0 1.0	1	1	1	0	0	0	0	1	0
 SYBC	86.7124	27.8143	0	1	0	0	0	/foo/bar	/Users/dmelgar/Slip_inv/Nepal_example/data/waveforms/SYBC.disp	/foo/bar	/foo/bar	/foo/bar	1	1	1	1.0 1.0 1.0	1	1	1	0	0	0	0	1	0
 CHLM	85.3141	28.2072	0	1	0	0	0	/foo/bar	/Users/dmelgar/Slip_inv/Nepal_example/data/waveforms/CHLM.disp	/foo/bar	/foo/bar	/foo/bar	1	1	1	1.0 1.0 1.0	1	1	1	0	0	0	0	1	0
+```
