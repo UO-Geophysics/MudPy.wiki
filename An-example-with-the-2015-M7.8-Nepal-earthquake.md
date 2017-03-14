@@ -187,4 +187,6 @@ which should make this plot:
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/nepal_slip.png)
 
-Is this model good enough? That's up to each researcher. This is a good start, but you can see
+If you want to make nicer plots (with GMT for example) the slip data is in the file `example.0012.inv`.
+
+Now Is this model good enough? That's up to each researcher. This is a good start the static offsets are well modeled and some of the dynamic features too. However you can see that the synthetics (red waveforms) arrive "before" the data meaning the rupture speed is probably too fast. You should now try running the model with 4 time windows. That will probably improve the fits by allowing slip at later "slower" times.
