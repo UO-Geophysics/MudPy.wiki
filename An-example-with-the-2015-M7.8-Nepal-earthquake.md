@@ -36,5 +36,7 @@ You should now see the entire inversion project folder structure. On my system i
 You need 3 auxiliary files to run the inversion (i) a fault geometry file (ii) a layered Earth structure file and (iii) a Green's function list file (GFlist) that specifies the station locations and types of data. MudPy requires the auxiliary files to be in specific locations so from `$MUD/examples/nepal_inverse/` copy the following files:
 
   (i) `nepal_10.fault` is the fault geometry and should be placed in `home/project_name/data/model_info/`
+
  (ii) `avouac.mod` is the Earth structure model and should be placed in `home/project_name/structure/`
+
 (iii) `nepal_simple_v2.gflist` is the GFlist file and should go in `home/project_name/data/station_info/`
