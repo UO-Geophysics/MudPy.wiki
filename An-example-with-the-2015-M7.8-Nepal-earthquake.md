@@ -58,3 +58,5 @@ SNDL	85.7989	27.3849	0	1	0	0	0	/foo/bar	/Users/dmelgar/Slip_inv/Nepal_example/da
 SYBC	86.7124	27.8143	0	1	0	0	0	/foo/bar	/Users/dmelgar/Slip_inv/Nepal_example/data/waveforms/SYBC.disp	/foo/bar	/foo/bar	/foo/bar	1	1	1	1.0 1.0 1.0	1	1	1	0	0	0	0	1	0
 CHLM	85.3141	28.2072	0	1	0	0	0	/foo/bar	/Users/dmelgar/Slip_inv/Nepal_example/data/waveforms/CHLM.disp	/foo/bar	/foo/bar	/foo/bar	1	1	1	1.0 1.0 1.0	1	1	1	0	0	0	0	1	0
 ```
+
+The five numbers `0	1	0	0	0` indicate the data type. These stations are all labeled as displacement waveforms. One station can have multiple data types. There are 5 columns that specify where the waveform (or static data) for that station lives. You'll note 4 of those columns are just empty place holders labeled `/foo/bar/` this is just to indicate there's no data for that data type. Change the displacement column (as above) to point to where you are keeping the waveform data.
