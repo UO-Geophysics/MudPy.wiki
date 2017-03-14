@@ -103,3 +103,19 @@ And once again run from the terminal:
 python /Users/dmelgar/code/MudPy/examples/nepal_inverse/nepal_version2.inv.py
 ```
 
+### Look at the output
+
+With some luck you will get a lot of output like this:
+
+```
+Running inversion 16 of 20 at regularization levels: ls =2.3357214690901213 , lt = 0.0
+... calcualting variance reduction...
+... Static ABIC requested
+... computing and saving synthetics...
+... writing model results to file /Users/dmelgar/Slip_inv/Nepal_example/output/inverse_models/models/example.0015.inv
+... inversion wall time was 0:00:00.699570, total wall time elapsed is 0:00:11.449828
+```
+
+The output files will be in `home/project_name/output/inverse_models/models` here's what it looks like for me
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/folder3.png)
