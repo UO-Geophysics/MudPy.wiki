@@ -25,3 +25,7 @@ Open the `nepal_version_2.inv.py` file and change the variables that define wher
 **Nothing else matters for now.** Next step is to run it. Go to the terminal and run the script by typing:
 
       python /Users/dmelgar/code/MudPy/examples/nepal_inverse/nepal_version2.inv.py
+
+You should now see the entire inversion project folder structure. On my system it looks like this:
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/folder2.png)
