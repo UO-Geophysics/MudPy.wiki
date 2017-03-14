@@ -6,3 +6,11 @@ Parameter files used for inversion have a .inv extension. This is not required I
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/folder1.png)
 
+### Edit the parameter file and run it with `init = 0`
+
+Open the `nepal_version_2.inv.py` file and change the variables that define where the inversion results and auxiliary files will be. This is a different folder than where you save your parameter files, like so:
+
+    home='/Users/dmelgar/Slip_inv/'
+    project_name='Nepal_example'
+    run_name='example'
+
