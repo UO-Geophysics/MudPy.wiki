@@ -23,4 +23,5 @@ Open the `nepal_version_2.inv.py` file and change the variables that define wher
     invert=0  # =1 runs inversion, =0 does nothing
 
 **Nothing else matters for now.** Next step is to run it. Go to the terminal and run the script by typing:
-     python /Users/dmelgar/code/MudPy/examples/nepal_inverse/nepal_version2.inv.py
+
+      python /Users/dmelgar/code/MudPy/examples/nepal_inverse/nepal_version2.inv.py
