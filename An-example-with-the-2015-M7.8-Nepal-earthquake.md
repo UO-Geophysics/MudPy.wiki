@@ -2,7 +2,7 @@ Here I will walk you step by step through running the Nepal earthquake. This is 
 
 ### Step 1: Create a folder for your parameter files in and copy the example .inv file
 
-Parameter files used for inversion have a .inv extension. This is not required I just do it so I have an easy way of identifying what is what. I have a folder separate from everything else where I keep my parameter (.inv) files. So **create a folder where you will save all your parameter files** and then **copy the file `nepal_version_2.inv.py` from `$MUD/examples/nepal_inverse\` into that folder**. In my case all my inversion files are in `/Users/dmelgar/Slip_inv/run/` this is what that folder looks like for me after copying the relevant file:
+Parameter files used for inversion have a .inv extension. This is not required I just do it so I have an easy way of identifying what is what. I have a folder separate from everything else where I keep my parameter (.inv) files. So **create a folder where you will save all your parameter files** and then **copy the file `nepal_version_2.inv.py` from `$MUD/examples/nepal_inverse/` into that folder**. In my case all my inversion files are in `/Users/dmelgar/Slip_inv/run/` this is what that folder looks like for me after copying the relevant file:
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/folder1.png)
 
