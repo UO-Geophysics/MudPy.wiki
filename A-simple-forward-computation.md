@@ -45,3 +45,7 @@ For a forward run you will need 5 auxiliary files defining the Earth structure m
 1) Earth structure: Copy the file `avouac.mod` from the examples folder to `home/project_name/structure/` the file should look like so:
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fwd-files-3.png)
+
+The first column is the layer thickness in km, the second column is vs in km/s, the third column is vp in km/s, the fourth column is density in g/cm^3, the fifth column is Qs and the last column is Qp.
+
+2) Station locations file: Copy the file `nepal.sta` to `home/project_name/data/station_info/`. This file is simply the coordinates of the sites you are interested in synthesizing.
