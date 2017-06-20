@@ -100,3 +100,37 @@ epicenter=array([84.708,28.147,15])
 And make sure you set `integrate=1` if you are interested in displacement synthetics or `integrate=0` for velocity synthetics. 
 
 That's it! Now run it like last time by typing at your terminal `$ python $PATH_TO_FILE/nepal.fwd.py`. You should see a lot of output indicating progress and you can see the GF's and synthetics being stored under `home/project_name/GFs/dynamic/`.
+
+
+# Run the waveform calculation
+After the GFs and synthetics are done set the action flags as follows for the waveform calculation:
+
+```
+init=0 
+make_green=0
+make_synthetics=0
+solve=1
+```
+
+And now simply run the parameter file again by typing at your terminal `$ python $PATH_TO_FILE/nepal.fwd.py`. This will load all the synthetics into a big fat matrix, delay them according tot he rupture onset times and matrix multiply with the slip model. The matrix containing the synthetics will be saved with the `G_name` value you specified in the parameter file and stored under `home/project_name/GFs/matrices`. provided you DON'T change the synthetics, you can speed up any re-runs by setting `G_from_file=True`. This will load the matrix rather than read each synthetic individually.
+
+Now check the output. Data are stored in `home/project_name/output/waveforms/`. Data re always saved in SAC format and in SI units, meters for displacement data and meters/second for velocity data. In ipython you can do:
+
+```
+from matplotlib import pyplot as plt
+from obspy import read
+
+st=read(u'/Users/dmelgar/Slip_inv/Nepal_forward_test/output/waveforms/nepal.rupt/KATNP.LYN.sac')
+plt.plot(st[0].times(),st[0].data)
+plt.show()
+```
+
+which should produce this plot:
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fwd-files-4.png)
+
+
+
+
+
+
