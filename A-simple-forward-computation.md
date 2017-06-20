@@ -43,3 +43,5 @@ $> python $PATH_TO_FILE/nepal.fwd.py
 For a forward run you will need 5 auxiliary files defining the Earth structure model, the fault geometry, the kinematic rupture, and the station locations and kinds of data you want to synthesize. Note that these files need to be in very specific locations where MudPy will look for them.
 
 1) Earth structure: Copy the file `avouac.mod` from the examples folder to `home/project_name/structure/` the file should look like so:
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fwd-files-3.png)
