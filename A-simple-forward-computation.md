@@ -1,1 +1,2 @@
-A simple forward model
+# Before you begin
+* [Install Mudpy](https://github.com/dmelgarm/MudPy/wiki). If you've already done this then run `git pull` from your terminal to make sure you have the up to date latest version with the right example files.
