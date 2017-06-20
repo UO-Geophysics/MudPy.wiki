@@ -48,4 +48,8 @@ For a forward run you will need 5 auxiliary files defining the Earth structure m
 
 The first column is the layer thickness in km, the second column is vs in km/s, the third column is vp in km/s, the fourth column is density in g/cm^3, the fifth column is Qs and the last column is Qp.
 
-2) Station locations file: Copy the file `nepal.sta` to `home/project_name/data/station_info/`. This file is simply the coordinates of the sites you are interested in synthesizing.
+2) Station locations file: Copy the file `nepal.sta` to `home/project_name/data/station_info/`. This file is simply the coordinates of the sites you are interested in synthesizing. For this example these are the locations of high rate GPS stations.
+
+3) Station gflist file: Copy the file `gps.gflist' to `home/project_name/data/station_info/`. THis file controls what types of data re synthesized, displacement (GPS), velocity (strong motion), InSAR, etc. You need to modify the paths to point to your specific project folder, right now it looks like this and points to the project folder on my system:
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fwd-files-4.png)
