@@ -97,4 +97,6 @@ time_epi=UTCDateTime('2015-04-25T06:11:26')
 epicenter=array([84.708,28.147,15]) 
 ```
 
-And make sure you set `integrate=1` if you are interested in displacement synthetics or `integrate=0` for velocity synthetics. That's it! Now ru it like last time by typing at your terminal `$ python $PATH_TO_FILE/nepal.fwd.py`. You should see a lot of output indicating progress and you can see the GF's and synthetics being stored under `home/project_name/GFs/dynamic/`.
+And make sure you set `integrate=1` if you are interested in displacement synthetics or `integrate=0` for velocity synthetics. 
+
+That's it! Now run it like last time by typing at your terminal `$ python $PATH_TO_FILE/nepal.fwd.py`. You should see a lot of output indicating progress and you can see the GF's and synthetics being stored under `home/project_name/GFs/dynamic/`.
