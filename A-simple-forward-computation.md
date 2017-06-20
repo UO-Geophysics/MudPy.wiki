@@ -54,8 +54,30 @@ The first column is the layer thickness in km, the second column is vs in km/s, 
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fwd-files-4.png)
 
-The columns with the 1's and 0's indicate which type of data we want to synthesized. In this case we are requesting high-rate dispalcement data.
+The columns with the 1's and 0's indicate which type of data we want to synthesized. In this case we are requesting high-rate displacement data.
 
 4) Fault geometry: Copy the file `nepal.fault` to `home/project_name/data/model_info/`. This file contains the fault geometry (nothing on the rupture kinematics yet) and you will need to build yourself. The header line indicates what each column is.
 
 5) Kinematic rupture model: Copy the file `nepal.rupt` to `home/project_name/forward_models`. This file contains the kinematic rupture description, explanations of the columns are in the headers. You need to create this file. If you have  USGS finite fault inversions look under `$MUDPY/src/python/mudpy/forward.py` there are two functions which you might be able to modify to suit your needs, `usgs2fault()` creates the `.fault` geometry file and `usgs2rupt()` creates the kinematic `.rupt` rupture file
+
+# Run the Green's functions and synthetics
+
+Now you are ready to generate impulse response Green's functions and convolve them with the source time function shape fo your choosing to generate synthetics. Set the action flags as follows:
+```
+init=0 
+make_green=1 
+make_synthetics=1 
+solve=0
+```
+
+Then define `static=0` to ensure you compute waveforms instead of static offsets. Also defione all the auxilliary files:
+
+```
+model_name='avouac.mod'   #Velocity model
+rupture_name='nepal.rupt'   #Rupture model, not needed for inversion
+fault_name='nepal.fault'    #Fault geometry
+station_file='nepal.sta'   #Station distribution
+GF_list='gps.gflist'#What GFs are to be computed for each station
+G_from_file=False
+G_name='nepal'
+```
