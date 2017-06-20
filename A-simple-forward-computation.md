@@ -127,7 +127,7 @@ plt.show()
 
 which should produce this plot:
 
-![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fwd-files-4.png)
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fwd-files-5.png)
 
 
 
