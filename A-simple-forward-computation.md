@@ -4,3 +4,4 @@
 
 # Do you have all the example files?
  Look under `$MUDPY/examples/forward_modeling/` you should see a listing of 6 files like so:
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fwd-files.png)
