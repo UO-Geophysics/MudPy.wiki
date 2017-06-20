@@ -53,3 +53,9 @@ The first column is the layer thickness in km, the second column is vs in km/s, 
 3) Station gflist file: Copy the file `gps.gflist' to `home/project_name/data/station_info/`. THis file controls what types of data re synthesized, displacement (GPS), velocity (strong motion), InSAR, etc. You need to modify the paths to point to your specific project folder, right now it looks like this and points to the project folder on my system:
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fwd-files-4.png)
+
+The columns with the 1's and 0's indicate which type of data we want to synthesized. In this case we are requesting high-rate dispalcement data.
+
+4) Fault geometry: Copy the file `nepal.fault` to `home/project_name/data/model_info/`. This file contains the fault geometry (nothing on the rupture kinematics yet) and you will need to build yourself. The header line indicates what each column is.
+
+5) Kinematic rupture model: Copy the file `nepal.rupt` to `home/project_name/forward_models`. This file contains the kinematic rupture description, explanations of the columns are in the headers. You need to create this file. If you have  USGS finite fault inversions look under `$MUDPY/src/python/mudpy/forward.py` there are two functions which you might be able to modify to suit your needs, `usgs2fault()` creates the `.fault` geometry file and `usgs2rupt()` creates the kinematic `.rupt` rupture file
