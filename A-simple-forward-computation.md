@@ -31,7 +31,7 @@ solve=0
 You are now ready to run the parameter file to create the folder structure. At your terminal run the python parameter file:
 
 ```
-$> python $PATH_TO_FILE/nepal.fwd.py
+$ python $PATH_TO_FILE/nepal.fwd.py
 ```
 
 `$PATH_TO_FILE` is the path where you are storing the parameter file. After s execution you should now see a new folder structure under `home/project_name` like so: 
@@ -70,14 +70,31 @@ make_synthetics=1
 solve=0
 ```
 
-Then define `static=0` to ensure you compute waveforms instead of static offsets. Also defione all the auxilliary files:
+Now set the number of cpus you have available for computation, on my laptop this is `ncpus=8`. Remember to look at the openMPI instructions (see above) to make sure parallel computing works for you. Now define `static=0` to ensure you compute waveforms instead of static offsets. Also define all the auxiliary files:
 
 ```
-model_name='avouac.mod'   #Velocity model
-rupture_name='nepal.rupt'   #Rupture model, not needed for inversion
-fault_name='nepal.fault'    #Fault geometry
-station_file='nepal.sta'   #Station distribution
-GF_list='gps.gflist'#What GFs are to be computed for each station
+model_name='avouac.mod'   
+rupture_name='nepal.rupt'   
+fault_name='nepal.fault'    
+station_file='nepal.sta'   
+GF_list='gps.gflist'
 G_from_file=False
 G_name='nepal'
 ```
+
+Next define the waveform parameters:
+
+```
+NFFT=512 ; dt=0.2  
+dk=0.2 ; pmin=0 ; pmax=1 ; kmax=10   
+custom_stf=None
+```
+
+This will generate synthetics with 512 samples sampled at 5Hz or 0.2s between samples. Now specify the event origin:
+
+```
+time_epi=UTCDateTime('2015-04-25T06:11:26')
+epicenter=array([84.708,28.147,15]) 
+```
+
+And make sure you set `integrate=1` if you are interested in displacement synthetics or `integrate=0` for velocity synthetics. That's it! Now ru it like last time by typing at your terminal `$ python $PATH_TO_FILE/nepal.fwd.py`. You should see a lot of output indicating progress and you can see the GF's and synthetics being stored under `home/project_name/GFs/dynamic/`.
