@@ -36,4 +36,4 @@ $> python $PATH_TO_FILE/nepal.fwd.py
 
 `$PATH_TO_FILE` is the path where you are storing the parameter file. After s execution you should now see a new folder structure under `home/project_name` like so: 
 
-![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fwd-files2.png)
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fwd-files-2.png)
