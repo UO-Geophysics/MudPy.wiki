@@ -6,7 +6,7 @@ This is not nearly as streamlined as for the other data types and could you use 
 
 #### 1. Produce displacement GFs and synthetics for a grid of seafloor points
 
-Nothing mysterious about this, make a grid of points on the seafloor, regular or irregular, then create a `.gflist` file for those points and request displacement waveform GFs and synthetics the same way you would for a regular inversion
+Nothing mysterious about this, make a grid of points on the seafloor, regular or irregular, then create a `.gflist` file for those points and request displacement waveform GFs and synthetics the same way you would for a regular inversion. To reduce comutation time use teporally oarse GF and syntehtics by setting $NFFT=64; dt=5.0$
 
 #### 2. Assemble those GFs into GeoClaw dtopo files for the seafloor deformation associated with each subfault.
 
