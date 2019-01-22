@@ -7,3 +7,7 @@ The details behind the fakequakes implementation can be found in these two paper
 * LeVeque, R. J., Waagan, K., González, F. I., Rim, D., & Lin, G. (2016). Generating random earthquake events for probabilistic tsunami hazard assessment. In Global Tsunami Science: Past and Future, Volume I (pp. 3671-3692). Birkhäuser, Cham.
 
 * Melgar, D., LeVeque, R. J., Dreger, D. S., & Allen, R. M. (2016). Kinematic rupture scenarios and synthetic displacement data: An example application to the Cascadia subduction zone. Journal of Geophysical Research: Solid Earth, 121(9), 6658-6674.
+
+## The fakequakes parameter file
+
+Begin by copying the file `subduction.fq.py` into a folder of your choice where you will keep your fakequakes runs. For example on my machine I have a folder `/home/dmelgar/fakequakes/run` where I keep all my parameter files. 
