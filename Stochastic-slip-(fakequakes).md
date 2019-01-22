@@ -25,3 +25,11 @@ Next notice the set of action flags in lines 19-26. These are used to define whi
 After running the parameter file you can open your file browser and verify that indeed the relevant folders have been created, you should see something like this:
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakequakes_folders.jpg)
+
+You have now created the folder structure. In order to avoid mistakes and confusion fakequakes and MudPy are very rigid in the sense that certain files have to be in certain folders. We will look at those auxiliary files next.
+
+## Auxiliary files
+
+### Fault geometry definition
+
+
