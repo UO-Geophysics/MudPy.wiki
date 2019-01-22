@@ -11,3 +11,6 @@ The details behind the fakequakes implementation can be found in these two paper
 ## The fakequakes parameter file
 
 Begin by copying the file `subduction.fq.py` into a folder of your choice where you will keep your fakequakes runs. For example on my machine I have a folder `/home/dmelgar/fakequakes/run` where I keep all my parameter files. 
+
+This is the parameter or control file that defines all the details of your models. Open it in a text editor or IDE (I use Spyder). The first thing we will do is initalize the file structure. The first lines of code look like this:
+
