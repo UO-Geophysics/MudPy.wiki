@@ -18,5 +18,9 @@ This is the parameter or control file that defines all the details of your model
 
 Set the `home` variable to a folder of your choice where you will keep your fakequakes projects. Also set the `project_name` variable to some suitable name that describes the project you will be working on. 
 
-Next notice the set of action flags
+Next notice the set of action flags in lines 19-26. These are used to define which actions you want the code to take. Set `init = 1` and run the parameter file by typing at your terminal `$> python /patth/to/file/subduction.fq.py` This will simply create the folder structure needed by fakequakes
+
+**NOTE** MudPy and fakequakes are still predominantly a python 2.7 code. Make sure you use a python 2.x interpreter when running these files. Porting to Python 3.x is underway.
+
+After running the parameter file you can open your file browser and verify that indeed the relevant folders have been created, you should see something like this:
 
