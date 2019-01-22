@@ -14,3 +14,9 @@ Begin by copying the file `subduction.fq.py` into a folder of your choice where 
 
 This is the parameter or control file that defines all the details of your models. Open it in a text editor or IDE (I use Spyder). The first thing we will do is initalize the file structure. The first lines of code look like this:
 
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakequakes_setup.jpg)
+
+Set the `home` variable to a folder of your choice where you will keep your fakequakes projects. Also set the `project_name` variable to some suitable name that describes the project you will be working on. 
+
+Next notice the set of action flags
+
