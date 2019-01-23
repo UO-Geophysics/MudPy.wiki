@@ -135,6 +135,8 @@ This will produce the following 3D plot, again, note that yours will look differ
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakequakes_slip3d.jpg)
 
+And that's that! Read the papers at the top of this wiki entry, play around with the parameters in the parameter file and send me an email if you have any questions.
+
 
 
 
