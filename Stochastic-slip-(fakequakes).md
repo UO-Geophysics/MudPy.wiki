@@ -18,7 +18,7 @@ This is the parameter or control file that defines all the details of your model
 
 Set the `home` variable to a folder of your choice where you will keep your fakequakes projects. Also set the `project_name` variable to some suitable name that describes the project you will be working on. 
 
-Next notice the set of action flags in lines 19-26. These are used to define which actions you want the code to take. Set `init = 1` and run the parameter file by typing at your terminal `$> python /patth/to/file/subduction.fq.py` This will simply create the folder structure needed by fakequakes
+Next notice the set of action flags in lines 19-26. These are used to define which actions you want the code to take. Set `init = 1` and run the parameter file by typing at your terminal `$> python /path/to/file/subduction.fq.py` This will simply create the folder structure needed by fakequakes
 
 **NOTE** MudPy and fakequakes are still predominantly a python 2.7 code. Make sure you use a python 2.x interpreter when running these files. Porting to Python 3.x is underway.
 
@@ -75,6 +75,13 @@ I will not discuss all of these in detail. For simplicity's sake the relevant on
 * `force_hypocenter` if `False` then for every slip model a random subfault will be chosen as the hypocenter. If `True` then the hypocenter will be forced to whatever value is in `hypocenter`.
 
 If you are interested in what the other parameters they are all explained in Melgar et al. (2016).
+
+
+## Run it!
+
+Ok, you're ready to go. Now simply change the action flags at the top. Set `init = 0` (otherwise you will initialize the folder structure and delete all that you have done). Now set `make_ruptures = 1`. Run the file once again by typing at your terminal `$> python /path/to/file/subduction.fq.py` you should see output in your terminal:
+
+
 
 
 
