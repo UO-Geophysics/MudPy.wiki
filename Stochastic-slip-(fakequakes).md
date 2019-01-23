@@ -70,6 +70,11 @@ I will not discuss all of these in detail. For simplicity's sake the relevant on
 * `UTM_zone`, fakequakes projects from geographic to cartesian coordinates using the UTM projection. This requires you define the [UTM zone](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system#/media/File:Utm-zones.jpg) (roughly) of the center of your fault model.
 * `Nrealizations` defines how many slip models you want per magnitude
 * `target_Mw` is a vector of desired magnitudes. In the erxample above it will be M7.5 through M8.5 in 0.1 magnitude unit increments. Thus there will be a total of 50 slip models generated (because `Nrealizations=5`)
+* `max_slip` is some reasonable bound (in meters) of what the maximum allowed slip will be
+* `time_epi` is the UTC date and time at which your synthetic events will originate
+* `force_hypocenter` if `False` then for every slip model a random subfault will be chosen as the hypocenter. If `True` then the hypocenter will be forced to whatever value is in `hypocenter`.
+
+If you are interested in what the other parameters they are all explained in Melgar et al. (2016).
 
 
 
