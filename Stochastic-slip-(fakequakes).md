@@ -98,6 +98,8 @@ And that's it, when that finishes you have your slip models.
 
 ### The output files
 
+For every rupture two files will be generated. A `.log` file with summary information about the rupture and a `.rupt` file with the actual slip model. All of these files will be fund under `output/ruptures`. Note that the value fo the variable `run_name` from the parameter file is used to label the files. If you change some parameter and want to save the new runs with another name (so as not to overwrite some previous run) simply change `run_name` to another value. 
+
 
 
 
