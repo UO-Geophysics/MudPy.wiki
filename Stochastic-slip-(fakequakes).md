@@ -34,4 +34,10 @@ You have now created the folder structure. In order to avoid mistakes and confus
 
 You have to decide a priori what fault geometry you want your stochastic slip models to be on. An example of such a file is, again, under `examples/fakequakes/planar`. Copy this file `subduction.fault` to the folder `/data/model_info` **within your fakequakes project folder.**
 
+Open the file in a text editor to see its contents. It should look something like this:
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakequakes_fault_file.jpg)
+
+The columns are slef explanatory. The fault is broken up into many subfaults. The file contains the geographic coordinates of the **centers** of each subfault as well as the depth in kilometers. The strike and dip of each subfault are defined as well as the length and width (in meters). Later on if you want to generate slip models on another geometry you need to create a `.fault` file with this exact structure. Note also that this file has ~7000 subfaults. This is because we are using relatively small subfaults, 4000 x 4000m over a relatively large area. The number of subfaults and size of the fault model will be entirely dependent on the application.
+
 
