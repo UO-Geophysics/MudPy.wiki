@@ -46,7 +46,7 @@ The second file you will need is a `.mod` file that defines the Earth structure.
 
 Open the file in a text editor to examine it. This is a very detailed layered Earth model for northern California used by the [SCEC BBP project](https://scec.usc.edu/scecpedia/Broadband_Platform). The file should look like this:
 
-https://github.com/dmelgarm/MudPy/blob/master/wiki/fakeuqakes_mod.jpg
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakeuqakes_mod.jpg)
 
 Due to somewhat silly reasons I will not explain here the columns in that file are ordered as follows: layer thickness in kilometers, S-wave speed in km/s, P-wave speed in km/s, density in kg/cm^3, S-wave attenuation, and P-wave attenuation. **Do not add headers to this file or unexpected results might occur**. Also note that the final layer has thickness of 0. this indicates an infinite halfspace below the previous layers. If you wanted to have just a homogenous halfspace you could have a `.mod` file with only one 0 thickness layer.
 
