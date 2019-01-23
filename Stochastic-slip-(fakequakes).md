@@ -64,10 +64,12 @@ Ok, now back to the `subduction.fq.py` parameter file. If all you want to do is 
 
 I will not discuss all of these in detail. For simplicity's sake the relevant ones are:
 
-`fault_name` is the name of your `.fault` file
-`model_name` is the name of your `.mod` velocity structure file
-`distances_name` is the name of a matrix variable which will be created at run-time. This matrix will hold the along-strike and along-dip distances between all subfaults. Simply give it a name that relates to the geometry you are using.
-`UTM_zone`, fakequakes projects from geographic to cartesian coordinates using the UTM projection. This requires you define the [UTM zone](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system#/media/File:Utm-zones.jpg) (roughly) of the center of your fault model.
+* `fault_name` is the name of your `.fault` file
+* `model_name` is the name of your `.mod` velocity structure file
+* `distances_name` is the name of a matrix variable which will be created at run-time. This matrix will hold the along-strike and along-dip distances between all subfaults. Simply give it a name that relates to the geometry you are using.
+* `UTM_zone`, fakequakes projects from geographic to cartesian coordinates using the UTM projection. This requires you define the [UTM zone](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system#/media/File:Utm-zones.jpg) (roughly) of the center of your fault model.
+* `Nrealizations` defines how many slip models you want per magnitude
+* `target_Mw` is a vector of desired magnitudes. In the erxample above it will be M7.5 through M8.5 in 0.1 magnitude unit increments. Thus there will be a total of 50 slip models generated (because `Nrealizations=5`)
 
 
 
