@@ -38,6 +38,16 @@ Open the file in a text editor to see its contents. It should look something lik
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakequakes_fault_file.jpg)
 
-The columns are slef explanatory. The fault is broken up into many subfaults. The file contains the geographic coordinates of the **centers** of each subfault as well as the depth in kilometers. The strike and dip of each subfault are defined as well as the length and width (in meters). Later on if you want to generate slip models on another geometry you need to create a `.fault` file with this exact structure. Note also that this file has ~7000 subfaults. This is because we are using relatively small subfaults, 4000 x 4000m over a relatively large area. The number of subfaults and size of the fault model will be entirely dependent on the application.
+The columns are self explanatory. The fault is broken up into many subfaults. The file contains the geographic coordinates of the **centers** of each subfault as well as the depth in kilometers. The strike and dip of each subfault are defined as well as the length and width (in meters). Later on if you want to generate slip models on another geometry you need to create a `.fault` file with this exact structure. Note also that this file has ~7000 subfaults. This is because we are using relatively small subfaults, 4000 x 4000m over a relatively large area. The number of subfaults and size of the fault model will be entirely dependent on the application.
+
+### Earth structure model file
+
+The second file you will need is a `.mod` file that defines the Earth structure. Fakequakes can handle homogenous half-space models and layered Earth models. There are examples of both in `examples/fakequakes/planar`. Lets use a layered Earth model, copy the file `bbp_norcal.mod` to the folder `/structure/` **within your fakequakes project folder.**
+
+Open the file in a text editor to examine it. This is a very detailed layered Earth model for northern California used by the [SCEC BBP project](https://scec.usc.edu/scecpedia/Broadband_Platform). The file should look like this:
+
+https://github.com/dmelgarm/MudPy/blob/master/wiki/fakeuqakes_mod.jpg
+
+Due to somewhat silly reasons I will not explain here the columns in that file are ordered as follows: layer thickness in kilometers, S-wave speed in km/s, P-wave speed in km/s, density in kg/cm^3, S-wave attenuation, and P-wave attenuation. **Do not add headers to this file or unexpected results might occur**. Also note that the final layer has thickness of 0. this indicates an infinite halfspace below the previous layers. If you wanted to have just a homogenous halfspace you could have a `.mod` file with only one 0 thickness layer.
 
 
