@@ -48,6 +48,18 @@ Open the file in a text editor to examine it. This is a very detailed layered Ea
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakeuqakes_mod.jpg)
 
-Due to somewhat silly reasons I will not explain here the columns in that file are ordered as follows: layer thickness in kilometers, S-wave speed in km/s, P-wave speed in km/s, density in kg/cm^3, S-wave attenuation, and P-wave attenuation. **Do not add headers to this file or unexpected results might occur**. Also note that the final layer has thickness of 0. this indicates an infinite halfspace below the previous layers. If you wanted to have just a homogenous halfspace you could have a `.mod` file with only one 0 thickness layer.
+Due to somewhat silly reasons, which I will not explain here, the columns in that file are ordered as follows: layer thickness in kilometers, S-wave speed in km/s, P-wave speed in km/s, density in kg/cm^3, S-wave attenuation, and P-wave attenuation. **Do not add headers to this file or unexpected results might occur**. Also note that the final layer has thickness of 0. this indicates an infinite halfspace below the previous layers. If you wanted to have just a homogenous halfspace you could have a `.mod` file with only one 0 thickness layer.
+
+### Final notes before running the rupture models
+
+That's it! It really is that simple you just need those two files, the `.fault` file and the `.mod` file together with the parameter file to get some nice stochastic slip models.
+
+Before moving on I will just point out that if you are interested in stochastic models with a diversity of magnitudes you don't need many different `.fault` files. You can simply have one fault geometry that is big enough to fit the range of magnitudes you are interested in and the code will generate ruptures with random parts of the bigger geometry as the center. This will become clear with the examples below and is also discussed in the Melgar et al. (2016) paper at great length.
+
+## Setting up the parameter file
+
+Ok, now back to the `subduction.fq.py` parameter file. First change the lines that specify the name of your `.fault` and `.mod file`, they should look like this:
+
+
 
 
