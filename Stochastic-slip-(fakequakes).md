@@ -98,7 +98,24 @@ And that's it, when that finishes you have your slip models.
 
 ### The output files
 
-For every rupture two files will be generated. A `.log` file with summary information about the rupture and a `.rupt` file with the actual slip model. All of these files will be fund under `output/ruptures`. Note that the value fo the variable `run_name` from the parameter file is used to label the files. If you change some parameter and want to save the new runs with another name (so as not to overwrite some previous run) simply change `run_name` to another value. 
+For every rupture two files will be generated. A `.log` file with summary information about the rupture and a `.rupt` file with the actual slip model. All of these files will be found under `output/ruptures`. Note that the value of the variable `run_name` from the parameter file is used to label the files. If you change some parameter and want to save the new runs with another name (so as not to overwrite some previous run) simply change `run_name` to another value. 
+
+The `.log` file with the summary information will look something like this, note that the actual values in your run will be different from mine since this is a stochastic method:
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakequakes_log.jpg)
+
+The `.rupt` file with the slip information looks like this (again values will change from run to run):
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakequakes_rupt.jpg)
+
+The columns are labeled. Some important ones are:
+
+*`dura`, this poorly named column, has the rise time (in seconds) of a particular subfault. Refer to Melgar et al. (2016) to see how the rise times are defined.
+*`ss-slip`, this column has slip in the "strike-slip" or `rake = 0` direction.
+*`ds-slip`, this column has slip in the "dip-slip" or `rake = 90` direction.
+*`rupt_time`, this column has the time (in seconds) at which a particular subfault starts slipping. If you are intersted only in static or instantaneous slip models you can safely disregard this column.
+
+
 
 
 
