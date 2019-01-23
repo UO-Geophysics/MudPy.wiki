@@ -117,7 +117,7 @@ The columns are labeled. Some important ones are:
 
 Some observations:
 * The total slip at a subfault will be given by (ss-slip^2 + ds-slip^2)^0.5
-* Note that even though we set `rake = 90` there are non-zero values int he `ss-slip` column. Once again this is due tot he stochastic nature of the code. On average the rake across the fault model will be 90, however small random deviations from this mean behavior are artificially introduced.
+* Note that even though we set `rake = 90` there are non-zero values in the `ss-slip` column. Once again this is due to the stochastic nature of the code. On average the rake across the fault model will be 90, however small random deviations from this mean behavior are artificially introduced.
 * Note some subfaults have zero slip. That's ok. Because this is a stochastic method not all subfaults will always participate in rupture. 
 * If you are interested only in static or instantaneous slip models you can safely disregard the `rupt_time` column in the `.rupt` output file.
 
