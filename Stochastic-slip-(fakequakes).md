@@ -110,10 +110,15 @@ The `.rupt` file with the slip information looks like this (again values will ch
 
 The columns are labeled. Some important ones are:
 
-*`dura`, this poorly named column, has the rise time (in seconds) of a particular subfault. Refer to Melgar et al. (2016) to see how the rise times are defined.
-*`ss-slip`, this column has slip in the "strike-slip" or `rake = 0` direction.
-*`ds-slip`, this column has slip in the "dip-slip" or `rake = 90` direction.
-*`rupt_time`, this column has the time (in seconds) at which a particular subfault starts slipping. If you are intersted only in static or instantaneous slip models you can safely disregard this column.
+* `dura`, this poorly named column, has the rise time (in seconds) of a particular subfault. Refer to Melgar et al. (2016) to see how the rise times are defined.
+* `ss-slip`, this column has slip in the "strike-slip" or `rake = 0` direction.
+* `ds-slip`, this column has slip in the "dip-slip" or `rake = 90` direction.
+* `rupt_time`, this column has the time (in seconds) at which a particular subfault starts slipping. 
+
+Some observations:
+* The total slip at a subfault will be given by (ss-slip^2 + ds-slip^2)^0.5
+* Note some subfaults have zero slip. That's ok. Because this is a stochastic method not all subfaults will always participate in rupture. 
+* If you are interested only in static or instantaneous slip models you can safely disregard the `rupt_time` column in the `.rupt` output file.
 
 
 
