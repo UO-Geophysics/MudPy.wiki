@@ -32,4 +32,6 @@ You have now created the folder structure. In order to avoid mistakes and confus
 
 ### Fault geometry definition
 
+You have to decide a priori what fault geometry you want your stochastic slip models to be on. An example of such a file is, again, under `examples/fakequakes/planar`. Copy this file `subduction.fault` to the folder `/data/model_info` **within your fakequakes project folder.**
+
 
