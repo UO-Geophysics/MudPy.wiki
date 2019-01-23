@@ -81,6 +81,10 @@ If you are interested in what the other parameters they are all explained in Mel
 
 Ok, you're ready to go. Now simply change the action flags at the top. Set `init = 0` (otherwise you will initialize the folder structure and delete all that you have done). Now set `make_ruptures = 1`. Run the file once again by typing at your terminal `$> python /path/to/file/subduction.fq.py` you should see output in your terminal:
 
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakequakes_it_runs.jpg)
+
+This first step is a little slow if the fault model has many subfaults. Thankfully you only have to do it once. After the inter-fault distances have been calculated once you will see two `.npy` files (binary numpy arrays) appear in the `data/distances/` folder. Once these are there simply set `load_distances = 1` for future runs and these arrays will be loaded from disk rather than computed again. This speeds up the process greatly if you want to change other parameters in the parameter file and re-run the whole thing. 
+
 
 
 
