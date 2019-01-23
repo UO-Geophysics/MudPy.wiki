@@ -120,6 +120,21 @@ Some observations:
 * Note some subfaults have zero slip. That's ok. Because this is a stochastic method not all subfaults will always participate in rupture. 
 * If you are interested only in static or instantaneous slip models you can safely disregard the `rupt_time` column in the `.rupt` output file.
 
+### Viewing output
+
+I have written a visaulization module with some simple functions to view the slip models. If you want to make pretty plots I suggest using GMT. In any case to view one of the slip models in python you can do:
+
+
+```
+>>> from mudpy import view
+>>> rupture='view.slip3D('/Users/dmelgarm/FakeQuakes/subduction_test/output/ruptures/subduction.000047.rupt'
+>>> view.slip3D(rupture)
+```
+
+This will produce the following 3D plot, again, note that yours will look different:
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakequakes_slip3d.jpg)
+
 
 
 
