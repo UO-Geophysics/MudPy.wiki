@@ -58,7 +58,11 @@ Before moving on I will just point out that if you are interested in stochastic 
 
 ## Setting up the parameter file
 
-Ok, now back to the `subduction.fq.py` parameter file. First change the lines that specify the name of your `.fault` and `.mod file`, they should look like this:
+Ok, now back to the `subduction.fq.py` parameter file. If all you want to do is generate slip models not all of the parameters will be relevant. Many of them are related to waveform synthesis. For simply generating slip models these are the relevant ones:
+
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/fakequakes_params.jpg)
+
+First change the lines that specify the name of your `.fault` and `.mod file`, they should look like this:
 
 
 
