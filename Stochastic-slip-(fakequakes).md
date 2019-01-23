@@ -117,17 +117,18 @@ The columns are labeled. Some important ones are:
 
 Some observations:
 * The total slip at a subfault will be given by (ss-slip^2 + ds-slip^2)^0.5
+* Note that even though we set `rake = 90` there are non-zero values int he `ss-slip` column. Once again this is due tot he stochastic nature of the code. On average the rake across the fault model will be 90, however small random deviations from this mean behavior are artificially introduced.
 * Note some subfaults have zero slip. That's ok. Because this is a stochastic method not all subfaults will always participate in rupture. 
 * If you are interested only in static or instantaneous slip models you can safely disregard the `rupt_time` column in the `.rupt` output file.
 
 ### Viewing output
 
-I have written a visaulization module with some simple functions to view the slip models. If you want to make pretty plots I suggest using GMT. In any case to view one of the slip models in python you can do:
+I have written a visualization module with some simple functions to view the slip models. If you want to make pretty plots I suggest using GMT. In any case to view one of the slip models in python you can do:
 
 
 ```
 >>> from mudpy import view
->>> rupture='view.slip3D('/Users/dmelgarm/FakeQuakes/subduction_test/output/ruptures/subduction.000047.rupt'
+>>> rupture='/Users/dmelgarm/FakeQuakes/subduction_test/output/ruptures/subduction.000047.rupt'
 >>> view.slip3D(rupture)
 ```
 
