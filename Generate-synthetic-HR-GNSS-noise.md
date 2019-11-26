@@ -58,7 +58,19 @@ Z_noise=apply_spectrum(Z_noise,Zpsd,f,dt,is_gnss=True)
 
 And done, here's a quick plot of the time series:
 
+```
+plt.figure()
+plt.plot(E_noise)
+plt.plot(N_noise+0.2)
+plt.plot(Z_noise+0.4)
+plt.xlabel('Seconds')
+plt.ylabel('Position')
+plt.legend(['East','North','Up'],loc=0)
+plt.ylabel('Position (m)')
+plt.title('%dth percentile synthetic GNSS noise\n (waveforms offset for clarity)' % percentile)
+```
 
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/noise_50th.png)
 
 Compare to the 10th percentile (less noise) result:
 
