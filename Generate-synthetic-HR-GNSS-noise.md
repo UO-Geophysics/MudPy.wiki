@@ -74,4 +74,8 @@ plt.title('%dth percentile synthetic GNSS noise\n (waveforms offset for clarity)
 
 Compare to the 10th percentile (less noise) result:
 
+![](https://github.com/dmelgarm/MudPy/blob/master/wiki/noise_10th.png)
+
+Happy noising!
+
 
