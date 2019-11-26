@@ -23,3 +23,14 @@ percentile=50  #this can be 1,10,20,30,40,50,60,70,80, or 90
 duration=2400.
 ```
 
+Now build a random Gaussian white noise time series
+
+```
+# get white noise
+std=1.0 # this is a dummy parameter give it any value
+E_noise=windowed_gaussian(duration,dt,std=std,window_type=None)
+N_noise=windowed_gaussian(duration,dt,std=std,window_type=None)
+Z_noise=windowed_gaussian(duration,dt,std=std,window_type=None)
+noise=windowed_gaussian(duration,dt,std=std,window_type=None)
+```
+
