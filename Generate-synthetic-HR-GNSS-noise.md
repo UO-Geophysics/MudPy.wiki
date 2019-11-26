@@ -40,4 +40,26 @@ Now get the power spectra for each component of motion of noise at the specified
 f,Epsd,Npsd,Zpsd=gnss_psd(level=percentile,return_as_frequencies=True,return_as_db=False)
 ```
 
-Note we return the PSD in physical units (as opposed to dB as in the paper). This is important for correctly applying the spectra. For plotting to compare against the results int he paper you can return the spectra in dB. Also setting `return_as_frequencies` to `False` will return the periods at which the PSD is defined, as opposed to the frequencies.
+Note we return the PSD in physical units (as opposed to dB as in the paper). This is important for correctly applying the spectra. For plotting, to compare against the results in the paper, you can return the spectra in dB. Also setting `return_as_frequencies` to `False` will return the periods at which the PSD is defined, as opposed to the frequencies.
+
+Now convert the power spectra to **amplitude** spectra, and apply tot he white noise time series.
+
+```
+#Covnert PSDs to amplitude spectrum
+Epsd = Epsd**0.5
+Npsd = Npsd**0.5
+Zpsd = Zpsd**0.5
+
+#apply the spectrum
+E_noise=apply_spectrum(E_noise,Epsd,f,dt,is_gnss=True)
+N_noise=apply_spectrum(N_noise,Npsd,f,dt,is_gnss=True)
+Z_noise=apply_spectrum(Z_noise,Zpsd,f,dt,is_gnss=True)
+```
+
+And done, here's a quick plot of the time series:
+
+
+
+Compare to the 10th percentile (less noise) result:
+
+
