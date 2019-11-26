@@ -34,3 +34,10 @@ Z_noise=windowed_gaussian(duration,dt,std=std,window_type=None)
 noise=windowed_gaussian(duration,dt,std=std,window_type=None)
 ```
 
+Now get the power spectra for each component of motion of noise at the specified percentile level
+
+```
+f,Epsd,Npsd,Zpsd=gnss_psd(level=percentile,return_as_frequencies=True,return_as_db=False)
+```
+
+Note we return the PSD in physical units (as opposed to dB as in the paper). This is important for correctly applying the spectra. For plotting to compare against the results int he paper you can return the spectra in dB. Also setting `return_as_frequencies` to `False` will return the periods at which the PSD is defined, as opposed to the frequencies.
