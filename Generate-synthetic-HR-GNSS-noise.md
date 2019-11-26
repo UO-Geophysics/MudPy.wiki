@@ -72,7 +72,7 @@ plt.title('%dth percentile synthetic GNSS noise\n (waveforms offset for clarity)
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/noise_50th.png)
 
-Compare to the 10th percentile (less noise) result:
+Compare to the 10th percentile (less noise) result, by changing to `percentile=10`:
 
 ![](https://github.com/dmelgarm/MudPy/blob/master/wiki/noise_10th.png)
 
