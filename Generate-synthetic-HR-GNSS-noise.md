@@ -8,5 +8,18 @@ from mudpy.forward import gnss_psd
 import matplotlib.pyplot as plt
 ```
 
-`windowed_gaussain` simply generates a white noise time series. `gnss_psd` reads the different reference power spectra from file (again see Melgar et al. (2020) for the different noise spectra available. Finally `apply_spectrum` applies the noise spectra, int he frequency domain, tot he white noise time series.
+`windowed_gaussain` simply generates a white noise time series. `gnss_psd` reads the different reference power spectra from file, again, see Melgar et al. (2020) for the different noise spectra available. Finally `apply_spectrum` applies the noise spectra, in the frequency domain, tot he white noise time series.
+
+First some parameters:
+
+```
+#define sample rate of the time series (in seconds)
+dt=1.0
+
+#noise model (this is the percentile, here we start with median noise)
+percentile=50  #this can be 1,10,20,30,40,50,60,70,80, or 90
+
+#duration of time series (in seconds
+duration=2400.
+```
 
